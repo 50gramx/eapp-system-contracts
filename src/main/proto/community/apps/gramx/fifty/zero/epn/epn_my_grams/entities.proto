@@ -24,3 +24,15 @@ message EAMV17002 {
   google.protobuf.ListValue eamvt17012 = 11;
 }
 
+message EAMV17003 {
+  string eamvt17013 = 1;
+  string eamvt17014 = 2;
+  string eamvt17015 = 3;
+}
+
+message EAMV17004 {
+  google.protobuf.ListValue eamvt17016 = 1;
+  string eamvt17017 = 2;
+  string eamvt17018 = 3;
+}
+
