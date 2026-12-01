@@ -52,3 +52,59 @@ message EAMV11006 {
   string eamvt11036 = 14;
 }
 
+message EAMV11007 {
+  string eamvt11040 = 1;
+}
+
+message EAMV11008 {
+  string eamvt11041 = 1;
+}
+
+message EAMV11009 {
+  string eamvt11042 = 1;
+}
+
+message EAMV11010 {
+  string eamvt11043 = 1;
+  string eamvt11044 = 2;
+}
+
+message EAMV11011 {
+  string eamvt11045 = 1;
+  string eamvt11046 = 2;
+}
+
+message EAMV11012 {
+  string eamvt11047 = 1;
+}
+
+message EAMV11013 {
+  int64 eamvt11048 = 1;
+}
+
+message EAMV11014 {
+  string eamvt11049 = 1;
+  string eamvt11050 = 2;
+}
+
+message EAMV11015 {
+  string eamvt11051 = 1;
+}
+
+message EAMV11016 {
+  string eamvt11052 = 1;
+  string eamvt11053 = 2;
+  string eamvt11054 = 3;
+}
+
+message EAMV11017 {
+  string eamvt11055 = 1;
+  string eamvt11056 = 2;
+}
+
+message EAMV11018 {
+  string eamvt11057 = 1;
+  string eamvt11058 = 2;
+  string eamvt11059 = 3;
+}
+

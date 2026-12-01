@@ -16,3 +16,49 @@ message EAMV8102 {
   google.protobuf.ListValue eamvt8104 = 3;
 }
 
+message EAMV8103 {
+  string eamvt8105 = 1;
+}
+
+message EAMV8104 {
+  int64 eamvt8106 = 1;
+  string eamvt8107 = 2;
+  string eamvt8108 = 3;
+  string eamvt8109 = 4;
+}
+
+message EAMV8105 {
+  int64 eamvt8110 = 1;
+}
+
+message EAMV8106 {
+  int64 eamvt8111 = 1;
+  string eamvt8112 = 2;
+  string eamvt8113 = 3;
+  string eamvt8114 = 4;
+}
+
+message EAMV8107 {
+  string eamvt8115 = 1;
+}
+
+message EAMV8108 {
+  int64 eamvt8116 = 1;
+  int64 eamvt8117 = 2;
+  int64 eamvt8118 = 3;
+  string eamvt8119 = 4;
+}
+
+message EAMV8109 {
+  int64 eamvt8120 = 1;
+  int64 eamvt8121 = 2;
+  int64 eamvt8122 = 3;
+}
+
+message EAMV8110 {
+  int64 eamvt8123 = 1;
+  int64 eamvt8124 = 2;
+  int64 eamvt8125 = 3;
+  string eamvt8126 = 4;
+}
+

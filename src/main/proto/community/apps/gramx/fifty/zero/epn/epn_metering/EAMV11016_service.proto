@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.epn.epn_metering;
+
+import "community/apps/gramx/fifty/zero/epn/epn_metering/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_metering/services;services";
+
+service EAMV11016DiscoverService {
+  rpc EAMC11008 (EAMV11015) returns (EAMV11016);
+}
+
