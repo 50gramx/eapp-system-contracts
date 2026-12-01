@@ -622,9 +622,9 @@ jobs:
 
 
   # TypeScript messages (protoc-gen-es via buf) + typed clients for the website
-  # and web eApps. Founder must first create the repo eapp-typescript-domain
-  # (default branch main, with one initial commit) in the same owner; it reuses
-  # the PROTOBUF_TOKEN secret (needs contents:write on that repo too).
+  # and web eApps, published to eapp-typescript-domain with the same
+  # PROTOBUF_TOKEN as the other domain repos. An empty repo is fine: the first
+  # run creates its main branch.
   compile-typescript:
     runs-on: ubuntu-latest
     needs: prepare-version
@@ -634,13 +634,17 @@ jobs:
         with:
           path: system-contracts
 
-      - name: Checkout TypeScript Domain
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.repository_owner }}/eapp-typescript-domain
-          token: ${{ secrets.PROTOBUF_TOKEN }}
-          path: typescript-domain
-          ref: main
+      - name: Checkout TypeScript Domain (empty repo allowed)
+        env:
+          TOKEN: ${{ secrets.PROTOBUF_TOKEN }}
+        run: |
+          URL="https://x-access-token:${TOKEN}@github.com/${{ github.repository_owner }}/eapp-typescript-domain.git"
+          if git ls-remote --exit-code --heads "$URL" main >/dev/null 2>&1; then
+            git clone --depth 1 --branch main "$URL" typescript-domain
+          else
+            mkdir typescript-domain && cd typescript-domain
+            git init -q -b main && git remote add origin "$URL"
+          fi
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -691,4 +695,4 @@ jobs:
           git config user.email "actions@github.com"
           git add -A
           git commit -m "Update generated TypeScript for v${{ steps.build.outputs.version }}" || echo "No changes to commit"
-          git push origin main
+          git push origin HEAD:main
