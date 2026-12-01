@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:28:40.474Z",
+  "generatedAt": "2026-12-01T19:40:39.589Z",
   "contractsSource": "proto-files",
   "protoRoot": "/home/runner/work/eapp-system-contracts/eapp-system-contracts/src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -329,6 +329,12 @@
         "epn/epn_metering/EAMV11002_service.proto",
         "epn/epn_metering/EAMV11004_service.proto",
         "epn/epn_metering/EAMV11006_service.proto",
+        "epn/epn_metering/EAMV11008_service.proto",
+        "epn/epn_metering/EAMV11010_service.proto",
+        "epn/epn_metering/EAMV11012_service.proto",
+        "epn/epn_metering/EAMV11014_service.proto",
+        "epn/epn_metering/EAMV11016_service.proto",
+        "epn/epn_metering/EAMV11018_service.proto",
         "epn/epn_metering/entities.proto"
       ],
       "entities": {
@@ -373,6 +379,96 @@
                 "responseStream": false,
                 "responseType": "EAMV11006",
                 "capabilityCode": "EAMC11003"
+              }
+            ]
+          }
+        },
+        "EAMV11008": {
+          "protoFile": "epn/epn_metering/EAMV11008_service.proto",
+          "services": {
+            "EAMV11008DiscoverService": [
+              {
+                "methodName": "EAMC11004",
+                "requestStream": false,
+                "requestType": "EAMV11007",
+                "responseStream": false,
+                "responseType": "EAMV11008",
+                "capabilityCode": "EAMC11004"
+              }
+            ]
+          }
+        },
+        "EAMV11010": {
+          "protoFile": "epn/epn_metering/EAMV11010_service.proto",
+          "services": {
+            "EAMV11010DiscoverService": [
+              {
+                "methodName": "EAMC11005",
+                "requestStream": false,
+                "requestType": "EAMV11009",
+                "responseStream": false,
+                "responseType": "EAMV11010",
+                "capabilityCode": "EAMC11005"
+              }
+            ]
+          }
+        },
+        "EAMV11012": {
+          "protoFile": "epn/epn_metering/EAMV11012_service.proto",
+          "services": {
+            "EAMV11012DiscoverService": [
+              {
+                "methodName": "EAMC11006",
+                "requestStream": false,
+                "requestType": "EAMV11011",
+                "responseStream": false,
+                "responseType": "EAMV11012",
+                "capabilityCode": "EAMC11006"
+              }
+            ]
+          }
+        },
+        "EAMV11014": {
+          "protoFile": "epn/epn_metering/EAMV11014_service.proto",
+          "services": {
+            "EAMV11014DiscoverService": [
+              {
+                "methodName": "EAMC11007",
+                "requestStream": false,
+                "requestType": "EAMV11013",
+                "responseStream": false,
+                "responseType": "EAMV11014",
+                "capabilityCode": "EAMC11007"
+              }
+            ]
+          }
+        },
+        "EAMV11016": {
+          "protoFile": "epn/epn_metering/EAMV11016_service.proto",
+          "services": {
+            "EAMV11016DiscoverService": [
+              {
+                "methodName": "EAMC11008",
+                "requestStream": false,
+                "requestType": "EAMV11015",
+                "responseStream": false,
+                "responseType": "EAMV11016",
+                "capabilityCode": "EAMC11008"
+              }
+            ]
+          }
+        },
+        "EAMV11018": {
+          "protoFile": "epn/epn_metering/EAMV11018_service.proto",
+          "services": {
+            "EAMV11018DiscoverService": [
+              {
+                "methodName": "EAMC11009",
+                "requestStream": false,
+                "requestType": "EAMV11017",
+                "responseStream": false,
+                "responseType": "EAMV11018",
+                "capabilityCode": "EAMC11009"
               }
             ]
           }
@@ -695,6 +791,10 @@
       "goPackage": "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_wallet/services;services",
       "files": [
         "epn/epn_wallet/EAMV8102_service.proto",
+        "epn/epn_wallet/EAMV8104_service.proto",
+        "epn/epn_wallet/EAMV8106_service.proto",
+        "epn/epn_wallet/EAMV8108_service.proto",
+        "epn/epn_wallet/EAMV8110_service.proto",
         "epn/epn_wallet/entities.proto"
       ],
       "entities": {
@@ -709,6 +809,66 @@
                 "responseStream": false,
                 "responseType": "EAMV8102",
                 "capabilityCode": "EAMC8101"
+              }
+            ]
+          }
+        },
+        "EAMV8104": {
+          "protoFile": "epn/epn_wallet/EAMV8104_service.proto",
+          "services": {
+            "EAMV8104DiscoverService": [
+              {
+                "methodName": "EAMC8102",
+                "requestStream": false,
+                "requestType": "EAMV8103",
+                "responseStream": false,
+                "responseType": "EAMV8104",
+                "capabilityCode": "EAMC8102"
+              }
+            ]
+          }
+        },
+        "EAMV8106": {
+          "protoFile": "epn/epn_wallet/EAMV8106_service.proto",
+          "services": {
+            "EAMV8106DiscoverService": [
+              {
+                "methodName": "EAMC8103",
+                "requestStream": false,
+                "requestType": "EAMV8105",
+                "responseStream": false,
+                "responseType": "EAMV8106",
+                "capabilityCode": "EAMC8103"
+              }
+            ]
+          }
+        },
+        "EAMV8108": {
+          "protoFile": "epn/epn_wallet/EAMV8108_service.proto",
+          "services": {
+            "EAMV8108DiscoverService": [
+              {
+                "methodName": "EAMC8104",
+                "requestStream": false,
+                "requestType": "EAMV8107",
+                "responseStream": false,
+                "responseType": "EAMV8108",
+                "capabilityCode": "EAMC8104"
+              }
+            ]
+          }
+        },
+        "EAMV8110": {
+          "protoFile": "epn/epn_wallet/EAMV8110_service.proto",
+          "services": {
+            "EAMV8110DiscoverService": [
+              {
+                "methodName": "EAMC8105",
+                "requestStream": false,
+                "requestType": "EAMV8109",
+                "responseStream": false,
+                "responseType": "EAMV8110",
+                "capabilityCode": "EAMC8105"
               }
             ]
           }
