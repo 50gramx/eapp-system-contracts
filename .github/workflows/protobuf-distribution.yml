@@ -671,6 +671,15 @@ jobs:
           cp -r package.json tsconfig.json tsconfig.build.json buf.gen.yaml src ../../typescript-domain/
           echo "archive=$(ls $PWD/*.tgz | head -1)" >> $GITHUB_OUTPUT
 
+      - name: Commit TypeScript Changes
+        run: |
+          cd typescript-domain
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Update generated TypeScript for v${{ steps.build.outputs.version }}" || echo "No changes to commit"
+          git push origin HEAD:main
+
       - name: Publish TypeScript Package
         env:
           GH_TOKEN: ${{ secrets.PROTOBUF_TOKEN }}
@@ -687,12 +696,3 @@ jobs:
           gh release upload v$VERSION "${{ steps.build.outputs.archive }}" \
             --repo ${{ github.repository_owner }}/eapp-typescript-domain \
             --clobber
-
-      - name: Commit TypeScript Changes
-        run: |
-          cd typescript-domain
-          git config user.name "GitHub Actions"
-          git config user.email "actions@github.com"
-          git add -A
-          git commit -m "Update generated TypeScript for v${{ steps.build.outputs.version }}" || echo "No changes to commit"
-          git push origin HEAD:main
