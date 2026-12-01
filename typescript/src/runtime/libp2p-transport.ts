@@ -1,179 +1,215 @@
-// libp2p carrier for contract calls over /epn/call/1.0.0.
+// libp2p carrier for contract calls: the gram's /epn/call protocol, exactly as
+// epn-daemon internal/p2p/call.go frames it.
 //
-// SKELETON. The envelope below is a PLACEHOLDER (hand-rolled protobuf-style
-// fields) and MUST be aligned with the final wire format in epn-daemon before
-// use against a real gram. Framing assumed: unsigned-varint length prefix per
-// message, request written once, answers read as length-prefixed frames until
-// the stream ends or an end marker arrives.
+// FRAMING. One JSON object per line ("\n"-terminated, UTF-8), both ways. Go's
+// []byte fields are standard base64 with padding; "b" is therefore the base64
+// of the protobuf message bytes.
 //
-// Request  (placeholder): 1 code, 2 version, 3 request bytes, 4 target hint,
-//                         5 caller grant, 6 approval id, 7 org, 8 app
-// Response (placeholder): 1 result bytes, 2 error text, 3 receipt bytes,
-//                         4 end-of-stream marker
+//   header   {"m":"/community.apps.gramx.fifty.zero.<org>.<app>.<Svc>/<Code>",
+//             "meta":{"epn-gram":[..],"epn-version":[..],"epn-approval":[..]},
+//             "b":"<b64 request>", "grant":{epn.call.v1 DelegationEnvelope},
+//             "kind":"client"|"bidi"}                      (kind: 1.1.0 only; no "b")
+//   request  {"b":"<b64>"} per message after a kind header, then {"end":true}
+//            (an absent "b" is the empty message)
+//   answer   {"b":"<b64>"} ... then {"done":true}
+//            or {"s":"<b64 google.rpc.Status>"} as the final frame on failure
+//
+// /epn/call/1.0.0 carries unary + server-streaming (one request, in the header);
+// /epn/call/1.1.0 adds client-streaming and bidirectional. The version is the
+// capability flag: a gram that predates 1.1.0 fails the negotiation, which is
+// mapped to Unimplemented.
 
-import { ContractCallError, type CallOptions, type Receipt, type Transport } from "./transport.js";
+import { ContractCallError, b64, methodPath, unb64, type CallOptions, type Receipt, type Transport } from "./transport.js";
+import { statusToError } from "./status.js";
 
 export const CALL_PROTOCOL = "/epn/call/1.0.0";
+export const CALL_STREAM_PROTOCOL = "/epn/call/1.1.0";
 
-/** The slice of a libp2p stream we use (js-libp2p v2: async-iterable source plus send/close). */
+/** The slice of a libp2p stream we use (js-libp2p v2: async-iterable source plus send/closeWrite/close). */
 export interface Libp2pStreamLike {
   send(data: Uint8Array): boolean | Promise<void | boolean>;
+  /** Half-close: no more bytes from us, keep reading. */
+  closeWrite?(): Promise<void>;
   close(): Promise<void>;
+  abort?(err: Error): void;
   [Symbol.asyncIterator](): AsyncIterator<Uint8Array | { subarray(): Uint8Array }>;
 }
 
 /** The slice of a libp2p node we use. */
 export interface Libp2pLike {
-  dialProtocol(peer: unknown, protocol: string, opts?: { signal?: AbortSignal }): Promise<Libp2pStreamLike>;
+  dialProtocol(
+    peer: unknown,
+    protocol: string,
+    opts?: { signal?: AbortSignal; runOnLimitedConnection?: boolean },
+  ): Promise<Libp2pStreamLike>;
+}
+
+interface Header {
+  kind?: "client" | "bidi";
+  m: string;
+  meta?: Record<string, string[]>;
+  b?: string;
+  grant?: unknown;
+}
+
+interface AnswerFrame {
+  b?: string;
+  done?: boolean;
+  s?: string;
+}
+
+const te = new TextEncoder();
+
+function encodeLine(o: unknown): Uint8Array {
+  return te.encode(`${JSON.stringify(o)}\n`);
+}
+
+function header(org: string, app: string, code: string, opts: CallOptions | undefined, kind: Header["kind"], request?: Uint8Array): Header {
+  const h: Header = { m: methodPath(org, app, code) };
+  if (kind) h.kind = kind;
+  const meta: Record<string, string[]> = {};
+  if (opts?.targetHint) meta["epn-gram"] = [opts.targetHint];
+  if (opts?.version) meta["epn-version"] = [opts.version];
+  if (opts?.approvalId) meta["epn-approval"] = [opts.approvalId];
+  if (Object.keys(meta).length) h.meta = meta;
+  if (request && request.length) h.b = b64(request);
+  if (opts?.grant) {
+    try {
+      h.grant = JSON.parse(new TextDecoder().decode(opts.grant));
+    } catch {
+      throw new ContractCallError("InvalidArgument", "grant is not the JSON of an epn.call.v1 envelope", { grpcCode: 3 });
+    }
+  }
+  return h;
+}
+
+/** Newline-delimited lines of a libp2p byte stream (UTF-8 safe across chunks). */
+async function* readLines(stream: AsyncIterable<Uint8Array | { subarray(): Uint8Array }>): AsyncGenerator<string> {
+  const dec = new TextDecoder();
+  let buf = "";
+  for await (const chunk of stream) {
+    buf += dec.decode(chunk instanceof Uint8Array ? chunk : chunk.subarray(), { stream: true });
+    for (;;) {
+      const nl = buf.indexOf("\n");
+      if (nl < 0) break;
+      const line = buf.slice(0, nl).trim();
+      buf = buf.slice(nl + 1);
+      if (line) yield line;
+    }
+  }
+  const rest = (buf + dec.decode()).trim();
+  if (rest) yield rest;
+}
+
+/** Answer messages of one call; throws the gram's status on failure. */
+async function* answers(s: Libp2pStreamLike): AsyncGenerator<Uint8Array> {
+  for await (const line of readLines(s)) {
+    let f: AnswerFrame;
+    try {
+      f = JSON.parse(line) as AnswerFrame;
+    } catch {
+      throw new ContractCallError("Unavailable", "that gram's answer was unreadable", { grpcCode: 14 });
+    }
+    if (typeof f.s === "string") throw statusToError(unb64(f.s));
+    if (f.done) return;
+    yield f.b ? unb64(f.b) : new Uint8Array(0);
+  }
+  throw new ContractCallError("Unavailable", "that gram did not finish its answer", { grpcCode: 14 });
 }
 
 export class Libp2pTransport implements Transport {
-  private receipt: Receipt | undefined;
   constructor(
     private readonly node: Libp2pLike,
     /** Peer to dial (PeerId / Multiaddr), or a function resolving it per call. */
     private readonly peer: unknown,
+    /** Accept a relayed (limited) connection; calls are small JSON, which the cap is sized for. */
+    private readonly runOnLimitedConnection = true,
   ) {}
 
+  /** The call frames carry no receipt; receipts are read from the gram's ledger, not this carrier. */
   lastReceipt(): Receipt | undefined {
-    return this.receipt;
+    return undefined;
   }
 
   async unary(org: string, app: string, code: string, request: Uint8Array, opts?: CallOptions): Promise<Uint8Array> {
     let result: Uint8Array | undefined;
     for await (const r of this.stream(org, app, code, request, opts)) result = r;
-    if (!result) throw new ContractCallError(code, "empty response");
+    if (!result) throw new ContractCallError("Unavailable", `${code}: empty response`, { grpcCode: 14 });
     return result;
   }
 
   async *stream(org: string, app: string, code: string, request: Uint8Array, opts?: CallOptions): AsyncIterable<Uint8Array> {
-    const peer = typeof this.peer === "function" ? (this.peer as () => unknown)() : this.peer;
-    const s = await this.node.dialProtocol(peer, CALL_PROTOCOL, { signal: opts?.signal });
+    const h = header(org, app, code, opts, undefined, request);
+    const s = await this.open(CALL_PROTOCOL, opts);
     try {
-      await s.send(frame(encodeEnvelope(org, app, code, request, opts)));
-      const reader = new FrameReader();
-      for await (const chunk of s) {
-        const bytes = chunk instanceof Uint8Array ? chunk : chunk.subarray();
-        for (const msg of reader.push(bytes)) {
-          const resp = decodeResponse(msg);
-          if (resp.error) throw new ContractCallError(code, resp.error);
-          if (resp.receipt) this.receipt = { raw: resp.receipt };
-          if (resp.result) yield resp.result;
-          if (resp.end) return;
-        }
-      }
+      await s.send(encodeLine(h));
+      await s.closeWrite?.();
+      yield* answers(s);
     } finally {
       await s.close().catch(() => undefined);
     }
   }
-}
 
-// ---- placeholder envelope codec (to be replaced by the daemon's schema) ----
-
-const te = new TextEncoder();
-const td = new TextDecoder();
-
-function varint(n: number): number[] {
-  const out: number[] = [];
-  while (n > 0x7f) {
-    out.push((n % 128) | 0x80);
-    n = Math.floor(n / 128);
+  async clientStream(org: string, app: string, code: string, requests: AsyncIterable<Uint8Array>, opts?: CallOptions): Promise<Uint8Array> {
+    let result: Uint8Array | undefined;
+    for await (const r of this.callerStream("client", org, app, code, requests, opts)) result = r;
+    if (!result) throw new ContractCallError("Unavailable", `${code}: empty response`, { grpcCode: 14 });
+    return result;
   }
-  out.push(n);
-  return out;
-}
 
-function concat(parts: Uint8Array[]): Uint8Array {
-  const out = new Uint8Array(parts.reduce((n, p) => n + p.length, 0));
-  let o = 0;
-  for (const p of parts) {
-    out.set(p, o);
-    o += p.length;
+  bidi(org: string, app: string, code: string, requests: AsyncIterable<Uint8Array>, opts?: CallOptions): AsyncIterable<Uint8Array> {
+    return this.callerStream("bidi", org, app, code, requests, opts);
   }
-  return out;
-}
 
-function field(tag: number, data: Uint8Array): Uint8Array {
-  return concat([Uint8Array.from(varint((tag << 3) | 2)), Uint8Array.from(varint(data.length)), data]);
-}
-
-function encodeEnvelope(org: string, app: string, code: string, request: Uint8Array, opts?: CallOptions): Uint8Array {
-  const parts = [field(1, te.encode(code)), field(3, request), field(7, te.encode(org)), field(8, te.encode(app))];
-  if (opts?.version) parts.push(field(2, te.encode(opts.version)));
-  if (opts?.targetHint) parts.push(field(4, te.encode(opts.targetHint)));
-  if (opts?.grant) parts.push(field(5, opts.grant));
-  if (opts?.approvalId) parts.push(field(6, te.encode(opts.approvalId)));
-  return concat(parts);
-}
-
-interface Response {
-  result?: Uint8Array;
-  error?: string;
-  receipt?: Uint8Array;
-  end?: boolean;
-}
-
-function decodeResponse(buf: Uint8Array): Response {
-  const r: Response = {};
-  let i = 0;
-  const readVarint = (): number => {
-    let n = 0;
-    let shift = 0;
-    for (;;) {
-      const b = buf[i++];
-      n += (b & 0x7f) * 2 ** shift;
-      if (!(b & 0x80)) return n;
-      shift += 7;
-    }
-  };
-  while (i < buf.length) {
-    const key = readVarint();
-    const tag = key >> 3;
-    const wire = key & 7;
-    if (wire === 0) {
-      const v = readVarint();
-      if (tag === 4) r.end = v !== 0;
-      continue;
-    }
-    if (wire !== 2) throw new ContractCallError("decode", `unsupported wire type ${wire}`);
-    const len = readVarint();
-    const data = buf.subarray(i, i + len);
-    i += len;
-    if (tag === 1) r.result = data;
-    else if (tag === 2) r.error = td.decode(data);
-    else if (tag === 3) r.receipt = data;
-  }
-  return r;
-}
-
-/** Unsigned-varint length prefix. */
-function frame(msg: Uint8Array): Uint8Array {
-  return concat([Uint8Array.from(varint(msg.length)), msg]);
-}
-
-class FrameReader {
-  private buf: Uint8Array = new Uint8Array(0);
-
-  push(chunk: Uint8Array): Uint8Array[] {
-    this.buf = concat([this.buf, chunk]);
-    const out: Uint8Array[] = [];
-    for (;;) {
-      let n = 0;
-      let shift = 0;
-      let i = 0;
-      let ok = false;
-      while (i < this.buf.length) {
-        const b = this.buf[i++];
-        n += (b & 0x7f) * 2 ** shift;
-        if (!(b & 0x80)) {
-          ok = true;
-          break;
-        }
-        shift += 7;
+  private async *callerStream(
+    kind: "client" | "bidi",
+    org: string,
+    app: string,
+    code: string,
+    requests: AsyncIterable<Uint8Array>,
+    opts?: CallOptions,
+  ): AsyncGenerator<Uint8Array> {
+    const h = header(org, app, code, opts, kind);
+    const s = await this.open(CALL_STREAM_PROTOCOL, opts);
+    // Requests are pumped while answers are read (bidi interleaves). If a send
+    // fails the gram has usually already answered; the answer carries the real
+    // reason, so the pump's own failure is dropped.
+    const pump = (async () => {
+      try {
+        await s.send(encodeLine(h));
+        for await (const m of requests) await s.send(encodeLine(m.length ? { b: b64(m) } : {}));
+        await s.send(encodeLine({ end: true }));
+        await s.closeWrite?.();
+      } catch {
+        /* see above */
       }
-      if (!ok || this.buf.length - i < n) return out;
-      out.push(this.buf.slice(i, i + n));
-      this.buf = this.buf.slice(i + n);
+    })();
+    try {
+      yield* answers(s);
+    } finally {
+      await s.close().catch(() => undefined);
+      void pump;
     }
+  }
+
+  private async open(protocol: string, opts?: CallOptions): Promise<Libp2pStreamLike> {
+    const peer = typeof this.peer === "function" ? (this.peer as () => unknown)() : this.peer;
+    let s: Libp2pStreamLike;
+    try {
+      s = await this.node.dialProtocol(peer, protocol, { signal: opts?.signal, runOnLimitedConnection: this.runOnLimitedConnection });
+    } catch (e) {
+      const m = e instanceof Error ? e.message : String(e);
+      if (protocol === CALL_STREAM_PROTOCOL && /protocol(s)? not supported|failed to negotiate/i.test(m)) {
+        throw new ContractCallError("Unimplemented", "that gram is too old for client or bidirectional streaming (/epn/call/1.1.0)", { grpcCode: 12 });
+      }
+      throw new ContractCallError("Unavailable", `that gram is not reachable now (or does not speak /epn/call): ${m}`, { grpcCode: 14 });
+    }
+    const sig = opts?.signal;
+    if (sig) {
+      const stop = () => s.abort?.(new Error("call aborted"));
+      if (sig.aborted) stop();
+      else sig.addEventListener("abort", stop, { once: true });
+    }
+    return s;
   }
 }

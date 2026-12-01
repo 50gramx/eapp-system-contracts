@@ -5,13 +5,16 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "license": "UNLICENSED",
   "scripts": {
     "generate": "npm run generate:messages && npm run generate:clients",
     "generate:messages": "node -e \"require('fs').rmSync('src/gen',{recursive:true,force:true})\" && buf generate ../src/main/proto --template buf.gen.yaml --path ../src/main/proto/community/apps/gramx/fifty/zero",
     "generate:clients": "node ../tool/generate-ts-consumer.mjs ../consumer-registry-manifest.json .",
     "typecheck": "tsc --noEmit",
+    "test": "vitest run",
     "build": "tsc -p tsconfig.build.json"
   },
   "dependencies": {
@@ -20,6 +23,8 @@
   "devDependencies": {
     "@bufbuild/buf": "1.75.0",
     "@bufbuild/protoc-gen-es": "2.17.0",
-    "typescript": "5.9.3"
+    "@types/node": "22.15.0",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
   }
 }
