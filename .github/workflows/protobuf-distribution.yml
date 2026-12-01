@@ -620,3 +620,75 @@ jobs:
 
 
 
+
+  # TypeScript messages (protoc-gen-es via buf) + typed clients for the website
+  # and web eApps. Founder must first create the repo eapp-typescript-domain
+  # (default branch main, with one initial commit) in the same owner; it reuses
+  # the PROTOBUF_TOKEN secret (needs contents:write on that repo too).
+  compile-typescript:
+    runs-on: ubuntu-latest
+    needs: prepare-version
+    steps:
+      - name: Checkout System Contracts
+        uses: actions/checkout@v4
+        with:
+          path: system-contracts
+
+      - name: Checkout TypeScript Domain
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/eapp-typescript-domain
+          token: ${{ secrets.PROTOBUF_TOKEN }}
+          path: typescript-domain
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate and build TypeScript package
+        id: build
+        run: |
+          VERSION="${{ needs.prepare-version.outputs.version }}"
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+          cd system-contracts/typescript
+          npm ci
+          npm run generate
+          npm run typecheck
+          npm run build
+          # Package version: YYYY.MM.<run id> (semver-valid, run id has no leading zero)
+          npm version "$VERSION" --no-git-tag-version
+          npm pack
+          # Mirror sources (not node_modules/dist) into the domain repo
+          cd ../..
+          find typescript-domain -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cd system-contracts/typescript
+          cp -r package.json tsconfig.json tsconfig.build.json buf.gen.yaml src ../../typescript-domain/
+          echo "archive=$(ls $PWD/*.tgz | head -1)" >> $GITHUB_OUTPUT
+
+      - name: Publish TypeScript Package
+        env:
+          GH_TOKEN: ${{ secrets.PROTOBUF_TOKEN }}
+        run: |
+          VERSION="${{ steps.build.outputs.version }}"
+          if ! gh release view v$VERSION --repo ${{ github.repository_owner }}/eapp-typescript-domain >/dev/null 2>&1; then
+            gh release create v$VERSION \
+              --repo ${{ github.repository_owner }}/eapp-typescript-domain \
+              --title "Release v$VERSION" \
+              --notes "TypeScript protobuf messages and typed clients" \
+              --draft=false \
+              --prerelease=false
+          fi
+          gh release upload v$VERSION "${{ steps.build.outputs.archive }}" \
+            --repo ${{ github.repository_owner }}/eapp-typescript-domain \
+            --clobber
+
+      - name: Commit TypeScript Changes
+        run: |
+          cd typescript-domain
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Update generated TypeScript for v${{ steps.build.outputs.version }}" || echo "No changes to commit"
+          git push origin main
