@@ -1,0 +1,163 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.portfolio;
+
+import "google/protobuf/struct.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities;entities";
+
+message EAMV27001 {
+  string level = 1;
+  string parent = 2;
+  string gramx = 3;
+}
+
+message EAMV27002 {
+  google.protobuf.ListValue items = 1;
+}
+
+message EAMV27003 {
+  string level = 1;
+  string title = 2;
+  string parent = 3;
+  string description = 4;
+  string estimate = 5;
+  string gramx = 6;
+  string vision = 7;
+  string roadmap = 8;
+  string sprint_goal = 9;
+}
+
+message EAMV27004 {
+  string id = 1;
+  string level = 2;
+  string parent_id = 3;
+  string title = 4;
+  string status = 5;
+  string error = 6;
+}
+
+message EAMV27005 {
+  string id = 1;
+  string runs = 2;
+}
+
+message EAMV27006 {
+  google.protobuf.Struct rollup = 1;
+  string tell_user = 2;
+  string error = 3;
+}
+
+message EAMV27007 {
+  string story = 1;
+}
+
+message EAMV27008 {
+  bool open = 1;
+  string why = 2;
+}
+
+message EAMV27009 {
+  string epic = 1;
+  string owners = 2;
+}
+
+message EAMV27010 {
+  string epic_id = 1;
+  string status = 2;
+  google.protobuf.ListValue needs_owners = 3;
+  google.protobuf.ListValue committed = 4;
+  google.protobuf.ListValue unowned = 5;
+  int64 already_committed = 6;
+  string next = 7;
+  string error = 8;
+}
+
+message EAMV27011 {
+  string sprint = 1;
+}
+
+message EAMV27012 {
+  string sprint = 1;
+  string status = 2;
+  string error = 3;
+}
+
+message EAMV27020 {
+  string id = 1;
+}
+
+message EAMV27021 {
+  google.protobuf.Struct item = 1;
+  google.protobuf.ListValue parents = 2;
+  google.protobuf.ListValue children = 3;
+  string revision = 4;
+  google.protobuf.Struct cost = 5;
+  string error = 6;
+}
+
+message EAMV27022 {
+  string id = 1;
+  string base_revision = 2;
+  string title = 3;
+  string description = 4;
+  string estimate = 5;
+  google.protobuf.ListValue acceptance = 6;
+}
+
+message EAMV27023 {
+  string id = 1;
+  string to = 2;
+  string base_revision = 3;
+}
+
+message EAMV27024 {
+  string id = 1;
+  string reason = 2;
+  string base_revision = 3;
+}
+
+message EAMV27025 {
+  string epic = 1;
+  google.protobuf.ListValue proposals = 2;
+}
+
+message EAMV27026 {
+  google.protobuf.ListValue proposals = 1;
+  string error = 2;
+}
+
+message EAMV27027 {
+  string story = 1;
+  string owner_kind = 2;
+  string owner = 3;
+  string by = 4;
+  string why = 5;
+}
+
+message EAMV27028 {
+  string sprint = 1;
+  google.protobuf.ListValue owners = 2;
+  bool over = 3;
+}
+
+message EAMV27029 {
+  string sprint = 1;
+  google.protobuf.ListValue columns = 2;
+  string tell_user = 3;
+}
+
+message EAMV27030 {
+  string id = 1;
+  string currency = 2;
+  string total = 3;
+  string credited = 4;
+  string paid = 5;
+  google.protobuf.ListValue receipts = 6;
+}
+
+message EAMV27031 {
+  string who = 1;
+  bool with_agents = 2;
+}
+
