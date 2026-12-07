@@ -338,3 +338,19 @@ message EAMV27057 {
   string eamvt27180 = 2;
 }
 
+message EAMV27058 {
+  string eamvt27181 = 1;
+}
+
+message EAMV27059 {
+  google.protobuf.Struct eamvt27182 = 1;
+  string eamvt27183 = 2;
+}
+
+message EAMV27060 {
+  string eamvt27184 = 1;
+  string eamvt27185 = 2;
+  string eamvt27186 = 3;
+  string eamvt27187 = 4;
+}
+
