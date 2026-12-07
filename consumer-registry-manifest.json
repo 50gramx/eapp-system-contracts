@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:10:05.547Z",
+  "generatedAt": "2026-12-07T20:22:09.325Z",
   "contractsSource": "proto-files",
   "protoRoot": "/home/runner/work/eapp-system-contracts/eapp-system-contracts/src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -1165,6 +1165,11 @@
         "fiftygramx/portfolio/EAMV27028_service.proto",
         "fiftygramx/portfolio/EAMV27029_service.proto",
         "fiftygramx/portfolio/EAMV27030_service.proto",
+        "fiftygramx/portfolio/EAMV27033_service.proto",
+        "fiftygramx/portfolio/EAMV27036_service.proto",
+        "fiftygramx/portfolio/EAMV27039_service.proto",
+        "fiftygramx/portfolio/EAMV27042_service.proto",
+        "fiftygramx/portfolio/EAMV27046_service.proto",
         "fiftygramx/portfolio/entities.proto"
       ],
       "entities": {
@@ -1369,6 +1374,121 @@
                 "responseStream": false,
                 "responseType": "EAMV27030",
                 "capabilityCode": "EAMC27018"
+              }
+            ]
+          }
+        },
+        "EAMV27033": {
+          "protoFile": "fiftygramx/portfolio/EAMV27033_service.proto",
+          "services": {
+            "EAMV27033DiscoverService": [
+              {
+                "methodName": "EAMC27020",
+                "requestStream": false,
+                "requestType": "EAMV27032",
+                "responseStream": false,
+                "responseType": "EAMV27033",
+                "capabilityCode": "EAMC27020"
+              }
+            ]
+          }
+        },
+        "EAMV27036": {
+          "protoFile": "fiftygramx/portfolio/EAMV27036_service.proto",
+          "services": {
+            "EAMV27036DiscoverService": [
+              {
+                "methodName": "EAMC27021",
+                "requestStream": false,
+                "requestType": "EAMV27034",
+                "responseStream": false,
+                "responseType": "EAMV27036",
+                "capabilityCode": "EAMC27021"
+              },
+              {
+                "methodName": "EAMC27022",
+                "requestStream": false,
+                "requestType": "EAMV27035",
+                "responseStream": false,
+                "responseType": "EAMV27036",
+                "capabilityCode": "EAMC27022"
+              }
+            ]
+          }
+        },
+        "EAMV27039": {
+          "protoFile": "fiftygramx/portfolio/EAMV27039_service.proto",
+          "services": {
+            "EAMV27039DiscoverService": [
+              {
+                "methodName": "EAMC27023",
+                "requestStream": false,
+                "requestType": "EAMV27037",
+                "responseStream": false,
+                "responseType": "EAMV27039",
+                "capabilityCode": "EAMC27023"
+              },
+              {
+                "methodName": "EAMC27024",
+                "requestStream": false,
+                "requestType": "EAMV27038",
+                "responseStream": false,
+                "responseType": "EAMV27039",
+                "capabilityCode": "EAMC27024"
+              }
+            ]
+          }
+        },
+        "EAMV27042": {
+          "protoFile": "fiftygramx/portfolio/EAMV27042_service.proto",
+          "services": {
+            "EAMV27042DiscoverService": [
+              {
+                "methodName": "EAMC27025",
+                "requestStream": false,
+                "requestType": "EAMV27041",
+                "responseStream": false,
+                "responseType": "EAMV27042",
+                "capabilityCode": "EAMC27025"
+              }
+            ]
+          }
+        },
+        "EAMV27046": {
+          "protoFile": "fiftygramx/portfolio/EAMV27046_service.proto",
+          "services": {
+            "EAMV27046DiscoverService": [
+              {
+                "methodName": "EAMC27026",
+                "requestStream": false,
+                "requestType": "EAMV27040",
+                "responseStream": false,
+                "responseType": "EAMV27046",
+                "capabilityCode": "EAMC27026"
+              },
+              {
+                "methodName": "EAMC27027",
+                "requestStream": false,
+                "requestType": "EAMV27043",
+                "responseStream": false,
+                "responseType": "EAMV27046",
+                "capabilityCode": "EAMC27027"
+              },
+              {
+                "methodName": "EAMC27028",
+                "requestStream": false,
+                "requestType": "EAMV27044",
+                "responseStream": false,
+                "responseType": "EAMV27046",
+                "capabilityCode": "EAMC27028"
+              },
+              {
+                "methodName": "EAMC27029",
+                "requestStream": false,
+                "requestType": "EAMV27045",
+                "responseStream": false,
+                "responseType": "EAMV27046",
+                "capabilityCode": "EAMC27029"
               }
             ]
           }
