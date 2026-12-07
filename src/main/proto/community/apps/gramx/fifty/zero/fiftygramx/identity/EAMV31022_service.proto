@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.identity;
+
+import "community/apps/gramx/fifty/zero/fiftygramx/identity/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/identity/services;services";
+
+service EAMV31022DiscoverService {
+  rpc EAMC31011 (EAMV31021) returns (EAMV31022);
+}
+

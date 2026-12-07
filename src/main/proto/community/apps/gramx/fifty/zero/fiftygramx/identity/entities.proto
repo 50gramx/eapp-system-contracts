@@ -1,0 +1,138 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.identity;
+
+import "google/protobuf/struct.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/identity/entities;entities";
+
+message EAMV31001 {
+  string eamvt31001 = 1;
+}
+
+message EAMV31002 {
+  string eamvt31002 = 1;
+  string eamvt31003 = 2;
+  string eamvt31004 = 3;
+}
+
+message EAMV31003 {
+  string eamvt31005 = 1;
+  string eamvt31006 = 2;
+  string eamvt31007 = 3;
+}
+
+message EAMV31004 {
+  string eamvt31008 = 1;
+  string eamvt31009 = 2;
+}
+
+message EAMV31005 {
+  string eamvt31010 = 1;
+}
+
+message EAMV31006 {
+  string eamvt31011 = 1;
+  string eamvt31012 = 2;
+  string eamvt31013 = 3;
+}
+
+message EAMV31007 {
+  string eamvt31014 = 1;
+  string eamvt31015 = 2;
+}
+
+message EAMV31008 {
+  string eamvt31016 = 1;
+  string eamvt31017 = 2;
+  string eamvt31018 = 3;
+}
+
+message EAMV31009 {
+  string eamvt31019 = 1;
+}
+
+message EAMV31010 {
+  string eamvt31020 = 1;
+  string eamvt31021 = 2;
+  string eamvt31022 = 3;
+  string eamvt31023 = 4;
+}
+
+message EAMV31011 {
+  string eamvt31024 = 1;
+  string eamvt31025 = 2;
+}
+
+message EAMV31012 {
+  string eamvt31026 = 1;
+  string eamvt31027 = 2;
+}
+
+message EAMV31013 {
+  string eamvt31028 = 1;
+}
+
+message EAMV31014 {
+  string eamvt31029 = 1;
+  string eamvt31030 = 2;
+  string eamvt31031 = 3;
+}
+
+message EAMV31015 {
+  string eamvt31032 = 1;
+}
+
+message EAMV31016 {
+  string eamvt31033 = 1;
+  string eamvt31034 = 2;
+  string eamvt31035 = 3;
+  string eamvt31036 = 4;
+  google.protobuf.ListValue eamvt31037 = 5;
+  google.protobuf.ListValue eamvt31038 = 6;
+  google.protobuf.ListValue eamvt31039 = 7;
+  string eamvt31040 = 8;
+  string eamvt31041 = 9;
+}
+
+message EAMV31017 {
+  string value = 1;
+}
+
+message EAMV31018 {
+  string eamvt31042 = 1;
+  string eamvt31043 = 2;
+  string eamvt31044 = 3;
+}
+
+message EAMV31019 {
+  string eamvt31045 = 1;
+  string eamvt31046 = 2;
+  string eamvt31047 = 3;
+  string eamvt31048 = 4;
+}
+
+message EAMV31020 {
+  string eamvt31049 = 1;
+}
+
+message EAMV31021 {
+  string eamvt31050 = 1;
+}
+
+message EAMV31022 {
+  string eamvt31051 = 1;
+  string eamvt31052 = 2;
+  string eamvt31053 = 3;
+}
+
+message EAMV31023 {
+  string eamvt31054 = 1;
+  string eamvt31055 = 2;
+}
+
+message EAMV31024 {
+  string eamvt31056 = 1;
+  string eamvt31057 = 2;
+}
+
