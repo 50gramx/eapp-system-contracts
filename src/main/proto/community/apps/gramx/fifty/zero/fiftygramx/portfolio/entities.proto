@@ -14,6 +14,7 @@ message EAMV27001 {
 
 message EAMV27002 {
   google.protobuf.ListValue items = 1;
+  string error = 2;
 }
 
 message EAMV27003 {
@@ -93,7 +94,8 @@ message EAMV27021 {
   google.protobuf.ListValue children = 3;
   string revision = 4;
   google.protobuf.Struct cost = 5;
-  string error = 6;
+  google.protobuf.ListValue move_to = 6;
+  string error = 7;
 }
 
 message EAMV27022 {
@@ -139,12 +141,15 @@ message EAMV27028 {
   string sprint = 1;
   google.protobuf.ListValue owners = 2;
   bool over = 3;
+  string error = 4;
 }
 
 message EAMV27029 {
   string sprint = 1;
   google.protobuf.ListValue columns = 2;
-  string tell_user = 3;
+  google.protobuf.ListValue rows = 3;
+  string tell_user = 4;
+  string error = 5;
 }
 
 message EAMV27030 {
@@ -154,6 +159,7 @@ message EAMV27030 {
   string credited = 4;
   string paid = 5;
   google.protobuf.ListValue receipts = 6;
+  string error = 7;
 }
 
 message EAMV27031 {
