@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.portfolio;
+
+import "community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/services;services";
+
+service EAMV27062DiscoverService {
+  rpc EAMC27039 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27040 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27041 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27042 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27043 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27044 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27045 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27046 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27047 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27048 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27049 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27050 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27051 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27052 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27053 (EAMV27061) returns (EAMV27062);
+  rpc EAMC27054 (EAMV27061) returns (EAMV27062);
+}
+
