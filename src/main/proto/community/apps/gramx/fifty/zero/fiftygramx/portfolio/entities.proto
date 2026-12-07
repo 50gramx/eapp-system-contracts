@@ -270,3 +270,71 @@ message EAMV27045 {
   bool eamvt27142 = 4;
 }
 
+message EAMV27047 {
+  string eamvt27146 = 1;
+  string eamvt27147 = 2;
+  string eamvt27148 = 3;
+  string eamvt27149 = 4;
+  string eamvt27150 = 5;
+  string eamvt27151 = 6;
+}
+
+message EAMV27049 {
+  google.protobuf.Struct eamvt27156 = 1;
+  google.protobuf.ListValue eamvt27157 = 2;
+  google.protobuf.Struct eamvt27158 = 3;
+  string eamvt27159 = 4;
+}
+
+message EAMV27048 {
+  string eamvt27152 = 1;
+  string eamvt27153 = 2;
+  string eamvt27154 = 3;
+  string eamvt27155 = 4;
+}
+
+message EAMV27050 {
+  string eamvt27160 = 1;
+  string eamvt27161 = 2;
+}
+
+message EAMV27051 {
+  google.protobuf.ListValue eamvt27162 = 1;
+  google.protobuf.Struct eamvt27163 = 2;
+  string eamvt27164 = 3;
+}
+
+message EAMV27052 {
+  string eamvt27165 = 1;
+  string eamvt27166 = 2;
+  string eamvt27167 = 3;
+  string eamvt27168 = 4;
+  string eamvt27169 = 5;
+  string eamvt27170 = 6;
+}
+
+message EAMV27055 {
+  google.protobuf.Struct eamvt27175 = 1;
+  google.protobuf.ListValue eamvt27176 = 2;
+  string eamvt27177 = 3;
+}
+
+message EAMV27053 {
+  string eamvt27171 = 1;
+}
+
+message EAMV27054 {
+  string eamvt27172 = 1;
+  string eamvt27173 = 2;
+  string eamvt27174 = 3;
+}
+
+message EAMV27056 {
+  string eamvt27178 = 1;
+}
+
+message EAMV27057 {
+  google.protobuf.ListValue eamvt27179 = 1;
+  string eamvt27180 = 2;
+}
+
