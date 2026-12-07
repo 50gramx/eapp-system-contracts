@@ -167,3 +167,104 @@ message EAMV27031 {
   bool eamvt27089 = 2;
 }
 
+message EAMV27032 {
+  string eamvt27090 = 1;
+}
+
+message EAMV27033 {
+  google.protobuf.ListValue eamvt27091 = 1;
+  string eamvt27092 = 2;
+}
+
+message EAMV27034 {
+  string eamvt27093 = 1;
+  string eamvt27094 = 2;
+  string eamvt27095 = 3;
+}
+
+message EAMV27036 {
+  google.protobuf.Struct eamvt27101 = 1;
+  google.protobuf.Struct eamvt27102 = 2;
+  string eamvt27103 = 3;
+}
+
+message EAMV27035 {
+  string eamvt27096 = 1;
+  string eamvt27097 = 2;
+  string eamvt27098 = 3;
+  string eamvt27099 = 4;
+  string eamvt27100 = 5;
+}
+
+message EAMV27037 {
+  string eamvt27104 = 1;
+}
+
+message EAMV27039 {
+  google.protobuf.Struct eamvt27118 = 1;
+  string eamvt27119 = 2;
+}
+
+message EAMV27038 {
+  string eamvt27105 = 1;
+  string eamvt27106 = 2;
+  string eamvt27107 = 3;
+  string eamvt27108 = 4;
+  string eamvt27109 = 5;
+  string eamvt27110 = 6;
+  string eamvt27111 = 7;
+  google.protobuf.ListValue eamvt27112 = 8;
+  string eamvt27113 = 9;
+  string eamvt27114 = 10;
+  string eamvt27115 = 11;
+  string eamvt27116 = 12;
+  string eamvt27117 = 13;
+}
+
+message EAMV27041 {
+  string eamvt27121 = 1;
+}
+
+message EAMV27042 {
+  google.protobuf.ListValue eamvt27122 = 1;
+  string eamvt27123 = 2;
+}
+
+message EAMV27040 {
+  string eamvt27120 = 1;
+}
+
+message EAMV27046 {
+  google.protobuf.Struct eamvt27143 = 1;
+  google.protobuf.ListValue eamvt27144 = 2;
+  string eamvt27145 = 3;
+}
+
+message EAMV27043 {
+  string eamvt27124 = 1;
+  string eamvt27125 = 2;
+  string eamvt27126 = 3;
+  string eamvt27127 = 4;
+  google.protobuf.ListValue eamvt27128 = 5;
+  google.protobuf.ListValue eamvt27129 = 6;
+  string eamvt27130 = 7;
+  string eamvt27131 = 8;
+  bool eamvt27132 = 9;
+  string eamvt27133 = 10;
+}
+
+message EAMV27044 {
+  string eamvt27134 = 1;
+  string eamvt27135 = 2;
+  string eamvt27136 = 3;
+  string eamvt27137 = 4;
+  string eamvt27138 = 5;
+}
+
+message EAMV27045 {
+  string eamvt27139 = 1;
+  string eamvt27140 = 2;
+  string eamvt27141 = 3;
+  bool eamvt27142 = 4;
+}
+
