@@ -871,6 +871,7 @@ message EAMV27133 {
   string eamvt27538 = 4;
   repeated EAMV27131 eamvt27539 = 5;
   EAMV27132 eamvt27540 = 6;
+  string eamvt28099 = 7;
 }
 
 message EAMV27131 {
