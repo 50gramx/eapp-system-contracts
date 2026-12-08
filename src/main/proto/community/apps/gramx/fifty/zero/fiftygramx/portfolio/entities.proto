@@ -1004,3 +1004,103 @@ message EAMV27151 {
   string eamvt27608 = 3;
 }
 
+message EAMV27154 {
+  string eamvt27619 = 1;
+  string eamvt27620 = 2;
+}
+
+message EAMV27156 {
+  EAMV27153 eamvt27628 = 1;
+  string eamvt27629 = 2;
+}
+
+message EAMV27153 {
+  string eamvt27614 = 1;
+  string eamvt27615 = 2;
+  string eamvt27616 = 3;
+  string eamvt27617 = 4;
+  repeated EAMV27152 eamvt27618 = 5;
+}
+
+message EAMV27152 {
+  string eamvt27609 = 1;
+  string eamvt27610 = 2;
+  string eamvt27611 = 3;
+  string eamvt27612 = 4;
+  string eamvt27613 = 5;
+}
+
+message EAMV27155 {
+  string eamvt27621 = 1;
+  string eamvt27622 = 2;
+  string eamvt27623 = 3;
+  string eamvt27624 = 4;
+  string eamvt27625 = 5;
+  string eamvt27626 = 6;
+  string eamvt27627 = 7;
+}
+
+message EAMV27158 {
+  string eamvt27632 = 1;
+}
+
+message EAMV27159 {
+  repeated EAMV27157 eamvt27633 = 1;
+  string eamvt27634 = 2;
+}
+
+message EAMV27157 {
+  string eamvt27630 = 1;
+  string eamvt27631 = 2;
+}
+
+message EAMV27162 {
+  string eamvt27645 = 1;
+  string eamvt27646 = 2;
+}
+
+message EAMV27164 {
+  EAMV27161 eamvt27654 = 1;
+  string eamvt27655 = 2;
+}
+
+message EAMV27161 {
+  string eamvt27640 = 1;
+  string eamvt27641 = 2;
+  string eamvt27642 = 3;
+  string eamvt27643 = 4;
+  repeated EAMV27160 eamvt27644 = 5;
+}
+
+message EAMV27160 {
+  string eamvt27635 = 1;
+  string eamvt27636 = 2;
+  string eamvt27637 = 3;
+  string eamvt27638 = 4;
+  string eamvt27639 = 5;
+}
+
+message EAMV27163 {
+  string eamvt27647 = 1;
+  string eamvt27648 = 2;
+  string eamvt27649 = 3;
+  string eamvt27650 = 4;
+  string eamvt27651 = 5;
+  string eamvt27652 = 6;
+  string eamvt27653 = 7;
+}
+
+message EAMV27166 {
+  string eamvt27658 = 1;
+}
+
+message EAMV27167 {
+  repeated EAMV27165 eamvt27659 = 1;
+  string eamvt27660 = 2;
+}
+
+message EAMV27165 {
+  string eamvt27656 = 1;
+  string eamvt27657 = 2;
+}
+
