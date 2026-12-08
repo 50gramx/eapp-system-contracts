@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.portfolio;
+
+import "community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/services;services";
+
+service EAMV27251DiscoverService {
+  rpc EAMC27119 (EAMV27248) returns (EAMV27251);
+  rpc EAMC27120 (EAMV27249) returns (EAMV27251);
+  rpc EAMC27121 (EAMV27250) returns (EAMV27251);
+  rpc EAMC27123 (EAMV27255) returns (EAMV27251);
+}
+
