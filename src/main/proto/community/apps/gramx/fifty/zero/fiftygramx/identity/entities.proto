@@ -57,12 +57,14 @@ message EAMV31010 {
   string eamvt31021 = 2;
   string eamvt31022 = 3;
   string eamvt31023 = 4;
+  string eamvt31059 = 5;
 }
 
 message EAMV31011 {
   string eamvt31024 = 1;
   string eamvt31025 = 2;
   string eamvt31026 = 3;
+  string eamvt31060 = 4;
 }
 
 message EAMV31012 {
