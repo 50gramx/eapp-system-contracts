@@ -1873,3 +1873,121 @@ message EAMV27275 {
   string eamvt28095 = 2;
 }
 
+message EAMV27284 {
+  string eamvt28130 = 1;
+  string eamvt28131 = 2;
+}
+
+message EAMV27290 {
+  EAMV27283 eamvt28163 = 1;
+  string eamvt28164 = 2;
+}
+
+message EAMV27283 {
+  string eamvt28121 = 1;
+  string eamvt28122 = 2;
+  string eamvt28123 = 3;
+  string eamvt28124 = 4;
+  repeated EAMV27278 eamvt28125 = 5;
+  EAMV27279 eamvt28126 = 6;
+  EAMV27280 eamvt28127 = 7;
+  EAMV27281 eamvt28128 = 8;
+  EAMV27282 eamvt28129 = 9;
+}
+
+message EAMV27278 {
+  string eamvt28100 = 1;
+  string eamvt28101 = 2;
+  string eamvt28102 = 3;
+  string eamvt28103 = 4;
+  string eamvt28104 = 5;
+}
+
+message EAMV27279 {
+  string eamvt28105 = 1;
+  string eamvt28106 = 2;
+  string eamvt28107 = 3;
+  string eamvt28108 = 4;
+}
+
+message EAMV27280 {
+  string eamvt28109 = 1;
+  string eamvt28110 = 2;
+  string eamvt28111 = 3;
+  string eamvt28112 = 4;
+}
+
+message EAMV27281 {
+  string eamvt28113 = 1;
+  string eamvt28114 = 2;
+  string eamvt28115 = 3;
+  string eamvt28116 = 4;
+}
+
+message EAMV27282 {
+  string eamvt28117 = 1;
+  string eamvt28118 = 2;
+  string eamvt28119 = 3;
+  string eamvt28120 = 4;
+}
+
+message EAMV27285 {
+  string eamvt28132 = 1;
+  string eamvt28133 = 2;
+  string eamvt28134 = 3;
+  string eamvt28135 = 4;
+  string eamvt28136 = 5;
+  string eamvt28137 = 6;
+  string eamvt28138 = 7;
+}
+
+message EAMV27286 {
+  string eamvt28139 = 1;
+  string eamvt28140 = 2;
+  string eamvt28141 = 3;
+  string eamvt28142 = 4;
+  string eamvt28143 = 5;
+  string eamvt28144 = 6;
+}
+
+message EAMV27287 {
+  string eamvt28145 = 1;
+  string eamvt28146 = 2;
+  string eamvt28147 = 3;
+  string eamvt28148 = 4;
+  string eamvt28149 = 5;
+  string eamvt28150 = 6;
+}
+
+message EAMV27288 {
+  string eamvt28151 = 1;
+  string eamvt28152 = 2;
+  string eamvt28153 = 3;
+  string eamvt28154 = 4;
+  string eamvt28155 = 5;
+  string eamvt28156 = 6;
+}
+
+message EAMV27289 {
+  string eamvt28157 = 1;
+  string eamvt28158 = 2;
+  string eamvt28159 = 3;
+  string eamvt28160 = 4;
+  string eamvt28161 = 5;
+  string eamvt28162 = 6;
+}
+
+message EAMV27292 {
+  string eamvt28167 = 1;
+}
+
+message EAMV27293 {
+  repeated EAMV27291 eamvt28168 = 1;
+  string eamvt28169 = 2;
+}
+
+message EAMV27291 {
+  string eamvt28165 = 1;
+  string eamvt28166 = 2;
+}
+
