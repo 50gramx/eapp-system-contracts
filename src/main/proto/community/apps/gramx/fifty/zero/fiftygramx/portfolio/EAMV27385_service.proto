@@ -12,5 +12,6 @@ service EAMV27385DiscoverService {
   rpc EAMC27186 (EAMV27384) returns (EAMV27385);
   rpc EAMC27187 (EAMV27384) returns (EAMV27385);
   rpc EAMC27188 (EAMV27384) returns (EAMV27385);
+  rpc EAMC27208 (EAMV27391) returns (EAMV27385);
 }
 
