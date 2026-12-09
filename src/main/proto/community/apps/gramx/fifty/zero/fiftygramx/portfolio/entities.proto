@@ -2492,3 +2492,27 @@ message EAMV27376 {
   string eamvt28472 = 6;
 }
 
+message EAMV27378 {
+  string eamvt28475 = 1;
+  string eamvt28476 = 2;
+  string eamvt28477 = 3;
+  string eamvt28478 = 4;
+  string eamvt28479 = 5;
+  string eamvt28480 = 6;
+  string eamvt28481 = 7;
+  string eamvt28482 = 8;
+  string eamvt28483 = 9;
+  string eamvt28484 = 10;
+  string eamvt28485 = 11;
+  string eamvt28486 = 12;
+}
+
+message EAMV27379 {
+  google.protobuf.Struct eamvt28487 = 1;
+  google.protobuf.ListValue eamvt28488 = 2;
+  google.protobuf.ListValue eamvt28489 = 3;
+  google.protobuf.Struct eamvt28490 = 4;
+  string eamvt28491 = 5;
+  string eamvt28492 = 6;
+}
+
