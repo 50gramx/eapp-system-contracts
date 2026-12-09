@@ -2516,3 +2516,13 @@ message EAMV27379 {
   string eamvt28492 = 6;
 }
 
+message EAMV27380 {
+  string eamvt28493 = 1;
+  string eamvt28494 = 2;
+}
+
+message EAMV27381 {
+  google.protobuf.Struct eamvt28495 = 1;
+  string eamvt28496 = 2;
+}
+
