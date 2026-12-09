@@ -15,6 +15,7 @@ message EAMV27001 {
 message EAMV27002 {
   google.protobuf.ListValue eamvt27004 = 1;
   string eamvt27005 = 2;
+  string eamvt28559 = 3;
 }
 
 message EAMV27003 {
