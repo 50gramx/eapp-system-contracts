@@ -2093,3 +2093,26 @@ message EAMV27316 {
   bool eamvt28217 = 6;
 }
 
+message EAMV27326 {
+  string eamvt28235 = 1;
+}
+
+message EAMV27327 {
+  string eamvt28236 = 1;
+  repeated EAMV27328 eamvt28237 = 2;
+  string eamvt28238 = 3;
+  string eamvt28239 = 4;
+  string eamvt28240 = 5;
+  string eamvt28241 = 6;
+  string eamvt28242 = 7;
+  string eamvt28243 = 8;
+  string eamvt28244 = 9;
+}
+
+message EAMV27328 {
+  string eamvt28245 = 1;
+  string eamvt28246 = 2;
+  string eamvt28247 = 3;
+  string eamvt28248 = 4;
+}
+
