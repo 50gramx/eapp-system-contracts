@@ -11,5 +11,6 @@ service EAMV27046DiscoverService {
   rpc EAMC27027 (EAMV27043) returns (EAMV27046);
   rpc EAMC27028 (EAMV27044) returns (EAMV27046);
   rpc EAMC27029 (EAMV27045) returns (EAMV27046);
+  rpc EAMC27170 (EAMV27044) returns (EAMV27046);
 }
 

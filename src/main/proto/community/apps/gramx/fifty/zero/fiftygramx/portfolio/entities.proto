@@ -2105,12 +2105,15 @@ message EAMV27327 {
   string eamvt28239 = 4;
   string eamvt28240 = 5;
   string eamvt28241 = 6;
-  string eamvt28242 = 7;
-  string eamvt28243 = 8;
-  string eamvt28244 = 9;
-  string eamvt28250 = 10;
-  string eamvt28251 = 11;
-  repeated EAMV27329 eamvt28252 = 12;
+  repeated EAMV27328 eamvt28389 = 7;
+  repeated EAMV27328 eamvt28390 = 8;
+  string eamvt28391 = 9;
+  string eamvt28242 = 10;
+  string eamvt28243 = 11;
+  string eamvt28244 = 12;
+  string eamvt28250 = 13;
+  string eamvt28251 = 14;
+  repeated EAMV27329 eamvt28252 = 15;
 }
 
 message EAMV27328 {
