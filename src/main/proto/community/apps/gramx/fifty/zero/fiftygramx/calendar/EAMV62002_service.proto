@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.calendar;
+
+import "community/apps/gramx/fifty/zero/fiftygramx/calendar/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/calendar/services;services";
+
+service EAMV62002DiscoverService {
+  rpc EAMC62001 (EAMV62001) returns (EAMV62002);
+}
+

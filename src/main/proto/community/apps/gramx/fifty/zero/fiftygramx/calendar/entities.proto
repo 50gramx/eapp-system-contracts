@@ -1,0 +1,136 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.calendar;
+
+import "google/protobuf/struct.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/calendar/entities;entities";
+
+message EAMV62001 {
+  string eamvt62001 = 1;
+  string eamvt62002 = 2;
+  string eamvt62003 = 3;
+  string eamvt62004 = 4;
+  string eamvt62005 = 5;
+  string eamvt62006 = 6;
+  string eamvt62007 = 7;
+}
+
+message EAMV62002 {
+  google.protobuf.ListValue eamvt62008 = 1;
+  string eamvt62009 = 2;
+  string eamvt62010 = 3;
+  string eamvt62011 = 4;
+  string eamvt62012 = 5;
+}
+
+message EAMV62003 {
+  string eamvt62013 = 1;
+  string eamvt62014 = 2;
+  string eamvt62015 = 3;
+  string eamvt62016 = 4;
+  string eamvt62017 = 5;
+  string eamvt62018 = 6;
+  string eamvt62019 = 7;
+  string eamvt62020 = 8;
+  string eamvt62021 = 9;
+  string eamvt62022 = 10;
+  string eamvt62023 = 11;
+  string eamvt62024 = 12;
+  string eamvt62025 = 13;
+  string eamvt62026 = 14;
+  string eamvt62027 = 15;
+  string eamvt62028 = 16;
+}
+
+message EAMV62004 {
+  google.protobuf.Struct eamvt62029 = 1;
+  string eamvt62030 = 2;
+  string eamvt62031 = 3;
+}
+
+message EAMV62005 {
+  string eamvt62032 = 1;
+  string eamvt62033 = 2;
+}
+
+message EAMV62006 {
+  google.protobuf.Struct eamvt62034 = 1;
+  string eamvt62035 = 2;
+  string eamvt62036 = 3;
+}
+
+message EAMV62007 {
+  string eamvt62037 = 1;
+  string eamvt62038 = 2;
+}
+
+message EAMV62008 {
+  google.protobuf.Struct eamvt62039 = 1;
+  string eamvt62040 = 2;
+}
+
+message EAMV62009 {
+  string eamvt62041 = 1;
+  string eamvt62042 = 2;
+  string eamvt62043 = 3;
+  string eamvt62044 = 4;
+}
+
+message EAMV62010 {
+  google.protobuf.Struct eamvt62045 = 1;
+  string eamvt62046 = 2;
+  string eamvt62047 = 3;
+}
+
+message EAMV62011 {
+  string eamvt62048 = 1;
+  string eamvt62049 = 2;
+  string eamvt62050 = 3;
+  string eamvt62051 = 4;
+}
+
+message EAMV62012 {
+  string eamvt62052 = 1;
+  string eamvt62053 = 2;
+  string eamvt62054 = 3;
+  google.protobuf.ListValue eamvt62055 = 4;
+  string eamvt62056 = 5;
+}
+
+message EAMV62013 {
+  string eamvt62057 = 1;
+  string eamvt62058 = 2;
+}
+
+message EAMV62014 {
+  google.protobuf.ListValue eamvt62059 = 1;
+  string eamvt62060 = 2;
+}
+
+message EAMV62015 {
+  string eamvt62061 = 1;
+  string eamvt62062 = 2;
+  string eamvt62063 = 3;
+}
+
+message EAMV62016 {
+  string eamvt62064 = 1;
+  string eamvt62065 = 2;
+  string eamvt62066 = 3;
+  string eamvt62067 = 4;
+  string eamvt62068 = 5;
+}
+
+message EAMV62017 {
+  string eamvt62069 = 1;
+  string eamvt62070 = 2;
+  string eamvt62071 = 3;
+}
+
+message EAMV62018 {
+  string eamvt62072 = 1;
+  string eamvt62073 = 2;
+  string eamvt62074 = 3;
+}
+
