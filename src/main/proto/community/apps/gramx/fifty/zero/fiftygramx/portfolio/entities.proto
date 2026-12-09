@@ -2626,3 +2626,24 @@ message EAMV27389 {
   string eamvt28558 = 4;
 }
 
+message EAMV27394 {
+  string eamvt28573 = 1;
+  string eamvt28574 = 2;
+  string eamvt28575 = 3;
+  string eamvt28576 = 4;
+  string eamvt28577 = 5;
+  string eamvt28578 = 6;
+}
+
+message EAMV27395 {
+  string eamvt28579 = 1;
+  string eamvt28580 = 2;
+  string eamvt28581 = 3;
+  string eamvt28582 = 4;
+  string eamvt28583 = 5;
+  string eamvt28584 = 6;
+  bool eamvt28585 = 7;
+  string eamvt28586 = 8;
+  string eamvt28587 = 9;
+}
+
