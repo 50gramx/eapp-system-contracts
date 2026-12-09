@@ -2647,3 +2647,15 @@ message EAMV27395 {
   string eamvt28587 = 9;
 }
 
+message EAMV27392 {
+  string eamvt28567 = 1;
+  string eamvt28568 = 2;
+  string eamvt28569 = 3;
+  string eamvt28570 = 4;
+}
+
+message EAMV27393 {
+  google.protobuf.Struct eamvt28571 = 1;
+  string eamvt28572 = 2;
+}
+
