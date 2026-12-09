@@ -66,7 +66,8 @@ function inferEntityName(protoFile, services) {
 const manifest = {
   generatedAt: new Date().toISOString(),
   contractsSource: 'proto-files',  // Manifest is generated from actual proto syntax, not YAML predictions
-  protoRoot,
+  // Repo-relative, so a manifest written on a laptop and on a runner is the same file.
+  protoRoot: path.relative(process.cwd(), protoRoot).split(path.sep).join('/'),
   packages: {},
 };
 

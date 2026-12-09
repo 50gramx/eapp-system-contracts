@@ -656,6 +656,9 @@ jobs:
         run: |
           VERSION="${{ needs.prepare-version.outputs.version }}"
           echo "version=$VERSION" >> $GITHUB_OUTPUT
+          # The clients are built from the manifest, which is regenerated from the protos
+          # here: the committed one lagged the protos (EAMV27062 -> typecheck failed 8-10 Dec).
+          (cd system-contracts && node tool/generate-consumer-registry-manifest.mjs)
           cd system-contracts/typescript
           npm ci
           npm run generate
