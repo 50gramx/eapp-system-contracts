@@ -2109,12 +2109,13 @@ message EAMV27327 {
   repeated EAMV27328 eamvt28389 = 7;
   repeated EAMV27328 eamvt28390 = 8;
   string eamvt28391 = 9;
-  string eamvt28242 = 10;
-  string eamvt28243 = 11;
-  string eamvt28244 = 12;
-  string eamvt28250 = 13;
-  string eamvt28251 = 14;
-  repeated EAMV27329 eamvt28252 = 15;
+  google.protobuf.ListValue eamvt28600 = 10;
+  string eamvt28242 = 11;
+  string eamvt28243 = 12;
+  string eamvt28244 = 13;
+  string eamvt28250 = 14;
+  string eamvt28251 = 15;
+  repeated EAMV27329 eamvt28252 = 16;
 }
 
 message EAMV27328 {
