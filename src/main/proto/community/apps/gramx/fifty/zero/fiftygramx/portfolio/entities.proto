@@ -2557,3 +2557,43 @@ message EAMV27385 {
   string eamvt28515 = 4;
 }
 
+message EAMV27386 {
+  string eamvt28516 = 1;
+  string eamvt28517 = 2;
+  string eamvt28518 = 3;
+  string eamvt28519 = 4;
+  string eamvt28520 = 5;
+  string eamvt28521 = 6;
+  string eamvt28522 = 7;
+  string eamvt28523 = 8;
+  string eamvt28524 = 9;
+  string eamvt28525 = 10;
+  string eamvt28526 = 11;
+  string eamvt28527 = 12;
+  string eamvt28528 = 13;
+  string eamvt28529 = 14;
+  string eamvt28530 = 15;
+  string eamvt28531 = 16;
+  string eamvt28532 = 17;
+  string eamvt28533 = 18;
+  string eamvt28534 = 19;
+  string eamvt28535 = 20;
+  string eamvt28536 = 21;
+  string eamvt28537 = 22;
+  string eamvt28538 = 23;
+  string eamvt28539 = 24;
+  string eamvt28540 = 25;
+  string eamvt28541 = 26;
+  string eamvt28542 = 27;
+}
+
+message EAMV27387 {
+  google.protobuf.ListValue eamvt28543 = 1;
+  google.protobuf.Struct eamvt28544 = 2;
+  google.protobuf.Struct eamvt28545 = 3;
+  google.protobuf.Struct eamvt28546 = 4;
+  google.protobuf.Struct eamvt28547 = 5;
+  google.protobuf.Struct eamvt28548 = 6;
+  string eamvt28549 = 7;
+}
+
