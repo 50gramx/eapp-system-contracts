@@ -73,3 +73,16 @@ message EAMV6014 {
   string eamvt6044 = 2;
 }
 
+message EAMV6015 {
+  string eamvt6046 = 1;
+  string eamvt6047 = 2;
+}
+
+message EAMV6016 {
+  string eamvt6048 = 1;
+  string eamvt6049 = 2;
+  google.protobuf.ListValue eamvt6050 = 3;
+  string eamvt6051 = 4;
+  string eamvt6052 = 5;
+}
+
