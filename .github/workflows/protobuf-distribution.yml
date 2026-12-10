@@ -10,6 +10,13 @@ on:
     types: [ protobuf-sync ]
   workflow_dispatch:
 
+# One run at a time. Runs used to race on the same domain repos: a push was rejected, the
+# jobs after it were skipped, and the dart consumer stayed behind (10 Dec 2026, run
+# 48654143884: Commit Go and Commit Dart Changes failed, so update-dart-consumer never ran).
+concurrency:
+  group: protobuf-distribution
+  cancel-in-progress: false
+
 jobs:
   prepare-version:
     runs-on: ubuntu-latest
@@ -426,6 +433,38 @@ jobs:
 
 
 
+
+  verify-consumer:
+    # The chain ends red if the dart consumer does not hold every door in the manifest.
+    # A green run with a stale consumer is what let eapp-live build without new doors.
+    needs: [update-dart-consumer]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout System Contracts
+        uses: actions/checkout@v4
+        with:
+          path: system-contracts
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Generate Consumer Registry Manifest
+        run: |
+          cd system-contracts
+          node tool/generate-consumer-registry-manifest.mjs
+
+      - name: Checkout Dart Consumer (as pushed)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/eapp-dart-consumer
+          ref: main
+          token: ${{ secrets.PROTOBUF_TOKEN || github.token }}
+          path: dart-consumer
+
+      - name: Every manifest door is in the dart consumer registry
+        run: node system-contracts/tool/verify-consumer-registry.mjs system-contracts/consumer-registry-manifest.json dart-consumer/lib/src/generated/mesh_registry.g.dart
 
   update-dart-implementation:
     needs: [create-central-index, compile-dart]
