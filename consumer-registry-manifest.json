@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:47:03.344Z",
+  "generatedAt": "2026-12-10T21:42:09.657Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -1115,6 +1115,66 @@
         },
         "entities": {
           "protoFile": "fiftygramx/calendar/entities.proto",
+          "services": {}
+        }
+      }
+    },
+    "community.apps.gramx.fifty.zero.fiftygramx.elastic": {
+      "goPackage": "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/elastic/services;services",
+      "files": [
+        "fiftygramx/elastic/EAMV72002_service.proto",
+        "fiftygramx/elastic/EAMV72004_service.proto",
+        "fiftygramx/elastic/EAMV72006_service.proto",
+        "fiftygramx/elastic/entities.proto"
+      ],
+      "entities": {
+        "EAMV72002": {
+          "protoFile": "fiftygramx/elastic/EAMV72002_service.proto",
+          "services": {
+            "EAMV72002DiscoverService": [
+              {
+                "methodName": "EAMC72001",
+                "requestStream": false,
+                "requestType": "EAMV72001",
+                "responseStream": false,
+                "responseType": "EAMV72002",
+                "capabilityCode": "EAMC72001"
+              }
+            ]
+          }
+        },
+        "EAMV72004": {
+          "protoFile": "fiftygramx/elastic/EAMV72004_service.proto",
+          "services": {
+            "EAMV72004DiscoverService": [
+              {
+                "methodName": "EAMC72002",
+                "requestStream": false,
+                "requestType": "EAMV72003",
+                "responseStream": false,
+                "responseType": "EAMV72004",
+                "capabilityCode": "EAMC72002"
+              }
+            ]
+          }
+        },
+        "EAMV72006": {
+          "protoFile": "fiftygramx/elastic/EAMV72006_service.proto",
+          "services": {
+            "EAMV72006DiscoverService": [
+              {
+                "methodName": "EAMC72003",
+                "requestStream": false,
+                "requestType": "EAMV72005",
+                "responseStream": false,
+                "responseType": "EAMV72006",
+                "capabilityCode": "EAMC72003"
+              }
+            ]
+          }
+        },
+        "entities": {
+          "protoFile": "fiftygramx/elastic/entities.proto",
           "services": {}
         }
       }
