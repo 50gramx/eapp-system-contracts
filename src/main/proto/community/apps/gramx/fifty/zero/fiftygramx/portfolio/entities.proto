@@ -97,6 +97,8 @@ message EAMV27021 {
   google.protobuf.Struct eamvt27048 = 5;
   google.protobuf.ListValue eamvt27049 = 6;
   string eamvt27050 = 7;
+  google.protobuf.ListValue eamvt28710 = 8;
+  google.protobuf.ListValue eamvt28711 = 9;
 }
 
 message EAMV27022 {
@@ -2008,6 +2010,7 @@ message EAMV27301 {
   string eamvt28173 = 3;
   string eamvt28174 = 4;
   string eamvt28175 = 5;
+  string eamvt28712 = 6;
 }
 
 message EAMV27302 {
@@ -2761,5 +2764,90 @@ message EAMV27406 {
   string eamvt28661 = 1;
   string eamvt28662 = 2;
   string eamvt28663 = 3;
+}
+
+message EAMV27420 {
+  string eamvt28588 = 1;
+  string eamvt28589 = 2;
+  string eamvt28590 = 3;
+}
+
+message EAMV27423 {
+  repeated EAMV27422 eamvt28670 = 1;
+  string eamvt28671 = 2;
+  repeated EAMV27421 eamvt28672 = 3;
+}
+
+message EAMV27422 {
+  string eamvt28597 = 1;
+  string eamvt28598 = 2;
+  string eamvt28599 = 3;
+  repeated string eamvt28668 = 4;
+  repeated EAMV27421 eamvt28669 = 5;
+}
+
+message EAMV27421 {
+  string eamvt28591 = 1;
+  string eamvt28592 = 2;
+  string eamvt28593 = 3;
+  string eamvt28594 = 4;
+  string eamvt28595 = 5;
+  string eamvt28596 = 6;
+}
+
+message EAMV27424 {
+  string eamvt28673 = 1;
+  string eamvt28674 = 2;
+  string eamvt28675 = 3;
+}
+
+message EAMV27426 {
+  EAMV27425 eamvt28680 = 1;
+  string eamvt28681 = 2;
+}
+
+message EAMV27425 {
+  string eamvt28676 = 1;
+  string eamvt28677 = 2;
+  string eamvt28678 = 3;
+  repeated string eamvt28679 = 4;
+}
+
+message EAMV27427 {
+  string eamvt28682 = 1;
+  string eamvt28683 = 2;
+  string eamvt28684 = 3;
+  string eamvt28685 = 4;
+}
+
+message EAMV27429 {
+  EAMV27428 eamvt28690 = 1;
+  string eamvt28691 = 2;
+}
+
+message EAMV27428 {
+  string eamvt28686 = 1;
+  string eamvt28687 = 2;
+  repeated string eamvt28688 = 3;
+  repeated string eamvt28689 = 4;
+}
+
+message EAMV27430 {
+  string eamvt28692 = 1;
+}
+
+message EAMV27432 {
+  repeated EAMV27431 eamvt28701 = 1;
+}
+
+message EAMV27431 {
+  string eamvt28693 = 1;
+  string eamvt28694 = 2;
+  string eamvt28695 = 3;
+  string eamvt28696 = 4;
+  string eamvt28697 = 5;
+  string eamvt28698 = 6;
+  string eamvt28699 = 7;
+  string eamvt28700 = 8;
 }
 
