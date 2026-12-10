@@ -139,3 +139,26 @@ message EAMV31024 {
   string eamvt31058 = 2;
 }
 
+message EAMV31025 {
+  string eamvt31061 = 1;
+  string eamvt31062 = 2;
+  string eamvt31063 = 3;
+  string eamvt31064 = 4;
+  string eamvt31065 = 5;
+  string eamvt31066 = 6;
+  string eamvt31067 = 7;
+  string eamvt31068 = 8;
+  string eamvt31069 = 9;
+}
+
+message EAMV31026 {
+  string eamvt31070 = 1;
+  string eamvt31071 = 2;
+  string eamvt31072 = 3;
+  string eamvt31073 = 4;
+  string eamvt31074 = 5;
+  string eamvt31075 = 6;
+  string eamvt31076 = 7;
+  string eamvt31077 = 8;
+}
+
