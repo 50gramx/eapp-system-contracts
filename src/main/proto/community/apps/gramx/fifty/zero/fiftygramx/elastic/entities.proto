@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.elastic;
+
+import "google/protobuf/struct.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/elastic/entities;entities";
+
+message EAMV72001 {
+  string eamvt72001 = 1;
+}
+
+message EAMV72002 {
+  google.protobuf.ListValue eamvt72002 = 1;
+  string eamvt72003 = 2;
+  string eamvt72004 = 3;
+}
+
+message EAMV72003 {
+  string eamvt72005 = 1;
+  string eamvt72006 = 2;
+  string eamvt72007 = 3;
+  string eamvt72008 = 4;
+}
+
+message EAMV72004 {
+  google.protobuf.ListValue eamvt72009 = 1;
+  string eamvt72010 = 2;
+}
+
+message EAMV72005 {
+  string eamvt72011 = 1;
+  string eamvt72012 = 2;
+  string eamvt72013 = 3;
+  string eamvt72014 = 4;
+  string eamvt72015 = 5;
+  string eamvt72016 = 6;
+  string eamvt72017 = 7;
+}
+
+message EAMV72006 {
+  google.protobuf.ListValue eamvt72018 = 1;
+  string eamvt72019 = 2;
+  google.protobuf.Struct eamvt72020 = 3;
+  string eamvt72021 = 4;
+}
+

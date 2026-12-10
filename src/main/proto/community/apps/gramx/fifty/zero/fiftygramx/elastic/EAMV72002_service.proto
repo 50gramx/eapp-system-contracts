@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.elastic;
+
+import "community/apps/gramx/fifty/zero/fiftygramx/elastic/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/elastic/services;services";
+
+service EAMV72002DiscoverService {
+  rpc EAMC72001 (EAMV72001) returns (EAMV72002);
+}
+
