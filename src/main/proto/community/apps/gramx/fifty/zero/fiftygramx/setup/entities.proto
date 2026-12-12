@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.setup;
+
+import "google/protobuf/struct.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/setup/entities;entities";
+
+message EAMV67101 {
+  string eamvt67101 = 1;
+  string eamvt67102 = 2;
+  string eamvt67103 = 3;
+}
+
+message EAMV67102 {
+  google.protobuf.ListValue eamvt67104 = 1;
+  string eamvt67105 = 2;
+  string eamvt67106 = 3;
+}
+
