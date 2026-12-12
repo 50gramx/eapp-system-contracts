@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:08:07.121Z",
+  "generatedAt": "2026-12-12T21:44:21.192Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -4135,6 +4135,34 @@
         },
         "entities": {
           "protoFile": "fiftygramx/portfolio/entities.proto",
+          "services": {}
+        }
+      }
+    },
+    "community.apps.gramx.fifty.zero.fiftygramx.setup": {
+      "goPackage": "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/setup/services;services",
+      "files": [
+        "fiftygramx/setup/EAMV67102_service.proto",
+        "fiftygramx/setup/entities.proto"
+      ],
+      "entities": {
+        "EAMV67102": {
+          "protoFile": "fiftygramx/setup/EAMV67102_service.proto",
+          "services": {
+            "EAMV67102DiscoverService": [
+              {
+                "methodName": "EAMC67101",
+                "requestStream": false,
+                "requestType": "EAMV67101",
+                "responseStream": false,
+                "responseType": "EAMV67102",
+                "capabilityCode": "EAMC67101"
+              }
+            ]
+          }
+        },
+        "entities": {
+          "protoFile": "fiftygramx/setup/entities.proto",
           "services": {}
         }
       }
