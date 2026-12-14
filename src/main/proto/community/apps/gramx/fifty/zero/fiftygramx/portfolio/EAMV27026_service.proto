@@ -8,5 +8,6 @@ option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/
 
 service EAMV27026DiscoverService {
   rpc EAMC27014 (EAMV27025) returns (EAMV27026);
+  rpc EAMC31017 (EAMV31035) returns (EAMV27026);
 }
 

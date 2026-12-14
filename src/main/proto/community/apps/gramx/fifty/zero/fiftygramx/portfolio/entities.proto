@@ -73,6 +73,7 @@ message EAMV27010 {
   int64 eamvt27036 = 6;
   string eamvt27037 = 7;
   string eamvt27038 = 8;
+  google.protobuf.ListValue eamvt31147 = 9;
 }
 
 message EAMV27011 {
@@ -83,6 +84,8 @@ message EAMV27012 {
   string eamvt27040 = 1;
   string eamvt27041 = 2;
   string eamvt27042 = 3;
+  google.protobuf.ListValue eamvt31145 = 4;
+  google.protobuf.Struct eamvt31146 = 5;
 }
 
 message EAMV27020 {
@@ -140,11 +143,24 @@ message EAMV27027 {
   string eamvt27071 = 5;
 }
 
+message EAMV31039 {
+  string eamvt31138 = 1;
+  google.protobuf.ListValue eamvt31139 = 2;
+  google.protobuf.ListValue eamvt31140 = 3;
+  int64 eamvt31141 = 4;
+  google.protobuf.Struct eamvt31142 = 5;
+  string eamvt31143 = 6;
+}
+
 message EAMV27028 {
   string eamvt27072 = 1;
   google.protobuf.ListValue eamvt27073 = 2;
   bool eamvt27074 = 3;
   string eamvt27075 = 4;
+  string eamvt31148 = 5;
+  double eamvt31149 = 6;
+  google.protobuf.Struct eamvt31150 = 7;
+  string eamvt31151 = 8;
 }
 
 message EAMV27029 {
@@ -153,6 +169,7 @@ message EAMV27029 {
   google.protobuf.ListValue eamvt27078 = 3;
   string eamvt27079 = 4;
   string eamvt27080 = 5;
+  string eamvt31144 = 6;
 }
 
 message EAMV27030 {
@@ -2919,5 +2936,43 @@ message EAMV28012 {
   string eamvt28743 = 1;
   string eamvt28744 = 2;
   string eamvt28745 = 3;
+}
+
+message EAMV31035 {
+  string eamvt31112 = 1;
+  string eamvt31113 = 2;
+  string eamvt31114 = 3;
+}
+
+message EAMV31036 {
+  string eamvt31115 = 1;
+  string eamvt31116 = 2;
+  string eamvt31117 = 3;
+}
+
+message EAMV31037 {
+  string eamvt31118 = 1;
+  string eamvt31119 = 2;
+  string eamvt31120 = 3;
+  string eamvt31121 = 4;
+  string eamvt31122 = 5;
+  string eamvt31123 = 6;
+  string eamvt31124 = 7;
+}
+
+message EAMV31038 {
+  string eamvt31125 = 1;
+  string eamvt31126 = 2;
+  string eamvt31127 = 3;
+  google.protobuf.ListValue eamvt31128 = 4;
+  int64 eamvt31129 = 5;
+  int64 eamvt31130 = 6;
+  int64 eamvt31131 = 7;
+  int64 eamvt31132 = 8;
+  int64 eamvt31133 = 9;
+  int64 eamvt31134 = 10;
+  int64 eamvt31135 = 11;
+  string eamvt31136 = 12;
+  string eamvt31137 = 13;
 }
 
