@@ -162,3 +162,46 @@ message EAMV31026 {
   string eamvt31077 = 8;
 }
 
+message EAMV31029 {
+  string eamvt31087 = 1;
+  string eamvt31088 = 2;
+}
+
+message EAMV31030 {
+  string eamvt31089 = 1;
+  string eamvt31090 = 2;
+  string eamvt31091 = 3;
+  string eamvt31092 = 4;
+  string eamvt31093 = 5;
+  string eamvt31094 = 6;
+  string eamvt31095 = 7;
+}
+
+message EAMV31033 {
+  string eamvt31103 = 1;
+  string eamvt31104 = 2;
+}
+
+message EAMV31034 {
+  string eamvt31105 = 1;
+  string eamvt31106 = 2;
+  string eamvt31107 = 3;
+  string eamvt31108 = 4;
+  string eamvt31109 = 5;
+  string eamvt31110 = 6;
+  string eamvt31111 = 7;
+}
+
+message EAMV31031 {
+  string eamvt31096 = 1;
+}
+
+message EAMV31032 {
+  string eamvt31097 = 1;
+  string eamvt31098 = 2;
+  string eamvt31099 = 3;
+  string eamvt31100 = 4;
+  string eamvt31101 = 5;
+  string eamvt31102 = 6;
+}
+
