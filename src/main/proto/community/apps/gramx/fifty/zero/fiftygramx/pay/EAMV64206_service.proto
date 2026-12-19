@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.pay;
+
+import "community/apps/gramx/fifty/zero/fiftygramx/pay/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/pay/services;services";
+
+service EAMV64206DiscoverService {
+  rpc EAMC64006 (EAMV64106) returns (EAMV64206);
+}
+
