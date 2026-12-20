@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:39:49.326Z",
+  "generatedAt": "2026-12-20T00:27:20.410Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -4683,6 +4683,9 @@
       "goPackage": "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/setup/services;services",
       "files": [
         "fiftygramx/setup/EAMV67102_service.proto",
+        "fiftygramx/setup/EAMV67104_service.proto",
+        "fiftygramx/setup/EAMV67105_service.proto",
+        "fiftygramx/setup/EAMV67107_service.proto",
         "fiftygramx/setup/entities.proto"
       ],
       "entities": {
@@ -4697,6 +4700,51 @@
                 "responseStream": false,
                 "responseType": "EAMV67102",
                 "capabilityCode": "EAMC67101"
+              }
+            ]
+          }
+        },
+        "EAMV67104": {
+          "protoFile": "fiftygramx/setup/EAMV67104_service.proto",
+          "services": {
+            "EAMV67104DiscoverService": [
+              {
+                "methodName": "EAMC67102",
+                "requestStream": false,
+                "requestType": "EAMV67103",
+                "responseStream": false,
+                "responseType": "EAMV67104",
+                "capabilityCode": "EAMC67102"
+              }
+            ]
+          }
+        },
+        "EAMV67105": {
+          "protoFile": "fiftygramx/setup/EAMV67105_service.proto",
+          "services": {
+            "EAMV67105DiscoverService": [
+              {
+                "methodName": "EAMC67103",
+                "requestStream": false,
+                "requestType": "EAMV67103",
+                "responseStream": false,
+                "responseType": "EAMV67105",
+                "capabilityCode": "EAMC67103"
+              }
+            ]
+          }
+        },
+        "EAMV67107": {
+          "protoFile": "fiftygramx/setup/EAMV67107_service.proto",
+          "services": {
+            "EAMV67107DiscoverService": [
+              {
+                "methodName": "EAMC67104",
+                "requestStream": false,
+                "requestType": "EAMV67106",
+                "responseStream": false,
+                "responseType": "EAMV67107",
+                "capabilityCode": "EAMC67104"
               }
             ]
           }
