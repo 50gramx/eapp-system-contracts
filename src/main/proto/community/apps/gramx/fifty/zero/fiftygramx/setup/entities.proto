@@ -18,3 +18,30 @@ message EAMV67102 {
   string eamvt67106 = 3;
 }
 
+message EAMV67103 {
+  string value = 1;
+}
+
+message EAMV67104 {
+  google.protobuf.ListValue eamvt67111 = 1;
+  string eamvt67112 = 2;
+  string eamvt67113 = 3;
+}
+
+message EAMV67105 {
+  google.protobuf.ListValue eamvt67114 = 1;
+  string eamvt67115 = 2;
+}
+
+message EAMV67106 {
+  string eamvt67116 = 1;
+  string eamvt67117 = 2;
+  string eamvt67118 = 3;
+}
+
+message EAMV67107 {
+  string eamvt67119 = 1;
+  string eamvt67120 = 2;
+  string eamvt67121 = 3;
+}
+
