@@ -18,12 +18,14 @@ message EAMV14002 {
 
 message EAMV14003 {
   string eamvt14005 = 1;
+  string eamvt14022 = 2;
 }
 
 message EAMV14004 {
   string eamvt14006 = 1;
   string eamvt14007 = 2;
   google.protobuf.ListValue eamvt14008 = 3;
+  google.protobuf.ListValue eamvt14021 = 4;
 }
 
 message EAMV14005 {
