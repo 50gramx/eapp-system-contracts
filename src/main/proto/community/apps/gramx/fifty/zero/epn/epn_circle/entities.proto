@@ -54,3 +54,9 @@ message EAMV15007 {
   string eamvt15024 = 4;
 }
 
+message EAMV15008 {
+  string eamvt15028 = 1;
+  string eamvt15029 = 2;
+  string eamvt15030 = 3;
+}
+
