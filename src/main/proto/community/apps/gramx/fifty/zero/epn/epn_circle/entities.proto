@@ -60,3 +60,20 @@ message EAMV15008 {
   string eamvt15030 = 3;
 }
 
+message EAMV15009 {
+  string eamvt15031 = 1;
+}
+
+message EAMV15011 {
+  repeated EAMV15010 eamvt15037 = 1;
+  string eamvt15038 = 2;
+}
+
+message EAMV15010 {
+  string eamvt15032 = 1;
+  string eamvt15033 = 2;
+  string eamvt15034 = 3;
+  string eamvt15035 = 4;
+  bool eamvt15036 = 5;
+}
+

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.epn.epn_circle;
+
+import "community/apps/gramx/fifty/zero/epn/epn_circle/entities.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_circle/services;services";
+
+service EAMV15011DiscoverService {
+  rpc EAMC15007 (EAMV15009) returns (EAMV15011);
+}
+
