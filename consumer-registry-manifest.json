@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:01:34.358Z",
+  "generatedAt": "2026-12-22T13:12:36.666Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -124,6 +124,7 @@
       "files": [
         "epn/epn_circle/EAMV15002_service.proto",
         "epn/epn_circle/EAMV15004_service.proto",
+        "epn/epn_circle/EAMV15011_service.proto",
         "epn/epn_circle/entities.proto"
       ],
       "entities": {
@@ -185,6 +186,21 @@
                 "responseStream": false,
                 "responseType": "EAMV15004",
                 "capabilityCode": "EAMC15006"
+              }
+            ]
+          }
+        },
+        "EAMV15011": {
+          "protoFile": "epn/epn_circle/EAMV15011_service.proto",
+          "services": {
+            "EAMV15011DiscoverService": [
+              {
+                "methodName": "EAMC15007",
+                "requestStream": false,
+                "requestType": "EAMV15009",
+                "responseStream": false,
+                "responseType": "EAMV15011",
+                "capabilityCode": "EAMC15007"
               }
             ]
           }
