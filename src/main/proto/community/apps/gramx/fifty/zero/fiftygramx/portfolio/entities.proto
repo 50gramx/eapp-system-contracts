@@ -14,8 +14,10 @@ message EAMV27001 {
 
 message EAMV27002 {
   google.protobuf.ListValue eamvt27004 = 1;
-  string eamvt27005 = 2;
-  string eamvt28559 = 3;
+  google.protobuf.Struct eamvt28811 = 2;
+  string eamvt28812 = 3;
+  string eamvt27005 = 4;
+  string eamvt28559 = 5;
 }
 
 message EAMV27003 {
@@ -93,15 +95,16 @@ message EAMV27020 {
 }
 
 message EAMV27021 {
-  google.protobuf.Struct eamvt27044 = 1;
-  google.protobuf.ListValue eamvt27045 = 2;
-  google.protobuf.ListValue eamvt27046 = 3;
-  string eamvt27047 = 4;
-  google.protobuf.Struct eamvt27048 = 5;
-  google.protobuf.ListValue eamvt27049 = 6;
-  string eamvt27050 = 7;
-  google.protobuf.ListValue eamvt28710 = 8;
-  google.protobuf.ListValue eamvt28711 = 9;
+  bool eamvt28810 = 1;
+  google.protobuf.Struct eamvt27044 = 2;
+  google.protobuf.ListValue eamvt27045 = 3;
+  google.protobuf.ListValue eamvt27046 = 4;
+  string eamvt27047 = 5;
+  google.protobuf.Struct eamvt27048 = 6;
+  google.protobuf.ListValue eamvt27049 = 7;
+  string eamvt27050 = 8;
+  google.protobuf.ListValue eamvt28710 = 9;
+  google.protobuf.ListValue eamvt28711 = 10;
 }
 
 message EAMV27022 {
@@ -2177,12 +2180,22 @@ message EAMV27330 {
 }
 
 message EAMV27334 {
-  string eamvt28268 = 1;
-  repeated EAMV27330 eamvt28269 = 2;
-  string eamvt28270 = 3;
-  string eamvt28271 = 4;
-  bool eamvt28272 = 5;
-  string eamvt28273 = 6;
+  bool eamvt28790 = 1;
+  bool eamvt28791 = 2;
+  bool eamvt28792 = 3;
+  bool eamvt28793 = 4;
+  bool eamvt28794 = 5;
+  bool eamvt28795 = 6;
+  bool eamvt28796 = 7;
+  bool eamvt28797 = 8;
+  bool eamvt28798 = 9;
+  bool eamvt28799 = 10;
+  string eamvt28268 = 11;
+  repeated EAMV27330 eamvt28269 = 12;
+  string eamvt28270 = 13;
+  string eamvt28271 = 14;
+  bool eamvt28272 = 15;
+  string eamvt28273 = 16;
 }
 
 message EAMV27335 {
@@ -2270,18 +2283,25 @@ message EAMV27346 {
 }
 
 message EAMV27348 {
-  string eamvt28331 = 1;
-  string eamvt28332 = 2;
-  string eamvt28333 = 3;
-  string eamvt28334 = 4;
-  string eamvt28335 = 5;
-  string eamvt28336 = 6;
-  string eamvt28337 = 7;
-  string eamvt28338 = 8;
-  string eamvt28339 = 9;
-  string eamvt28340 = 10;
-  string eamvt28341 = 11;
-  string eamvt28342 = 12;
+  bool eamvt28800 = 1;
+  bool eamvt28801 = 2;
+  bool eamvt28802 = 3;
+  bool eamvt28803 = 4;
+  bool eamvt28804 = 5;
+  bool eamvt28805 = 6;
+  bool eamvt28806 = 7;
+  string eamvt28331 = 8;
+  string eamvt28332 = 9;
+  string eamvt28333 = 10;
+  string eamvt28334 = 11;
+  string eamvt28335 = 12;
+  string eamvt28336 = 13;
+  string eamvt28337 = 14;
+  string eamvt28338 = 15;
+  string eamvt28339 = 16;
+  string eamvt28340 = 17;
+  string eamvt28341 = 18;
+  string eamvt28342 = 19;
 }
 
 message EAMV27347 {
