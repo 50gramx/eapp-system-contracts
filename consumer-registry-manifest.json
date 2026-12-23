@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:34:43.174Z",
+  "generatedAt": "2026-12-23T03:50:39.557Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -2022,6 +2022,8 @@
         "fiftygramx/portfolio/EAMV27402_service.proto",
         "fiftygramx/portfolio/EAMV27403_service.proto",
         "fiftygramx/portfolio/EAMV27407_service.proto",
+        "fiftygramx/portfolio/EAMV27410_service.proto",
+        "fiftygramx/portfolio/EAMV27412_service.proto",
         "fiftygramx/portfolio/EAMV27423_service.proto",
         "fiftygramx/portfolio/EAMV27426_service.proto",
         "fiftygramx/portfolio/EAMV27429_service.proto",
@@ -4138,6 +4140,14 @@
                 "responseStream": false,
                 "responseType": "EAMV27385",
                 "capabilityCode": "EAMC27208"
+              },
+              {
+                "methodName": "EAMC27229",
+                "requestStream": false,
+                "requestType": "EAMV27408",
+                "responseStream": false,
+                "responseType": "EAMV27385",
+                "capabilityCode": "EAMC27229"
               }
             ]
           }
@@ -4529,6 +4539,36 @@
                 "responseStream": false,
                 "responseType": "EAMV27407",
                 "capabilityCode": "EAMC27228"
+              }
+            ]
+          }
+        },
+        "EAMV27410": {
+          "protoFile": "fiftygramx/portfolio/EAMV27410_service.proto",
+          "services": {
+            "EAMV27410DiscoverService": [
+              {
+                "methodName": "EAMC27230",
+                "requestStream": false,
+                "requestType": "EAMV27384",
+                "responseStream": false,
+                "responseType": "EAMV27410",
+                "capabilityCode": "EAMC27230"
+              }
+            ]
+          }
+        },
+        "EAMV27412": {
+          "protoFile": "fiftygramx/portfolio/EAMV27412_service.proto",
+          "services": {
+            "EAMV27412DiscoverService": [
+              {
+                "methodName": "EAMC27231",
+                "requestStream": false,
+                "requestType": "EAMV27411",
+                "responseStream": false,
+                "responseType": "EAMV27412",
+                "capabilityCode": "EAMC27231"
               }
             ]
           }
