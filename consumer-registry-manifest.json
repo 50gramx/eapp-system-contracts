@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:23:39.366Z",
+  "generatedAt": "2026-12-23T03:26:33.678Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -4388,6 +4388,22 @@
                 "responseStream": false,
                 "responseType": "EAMV27397",
                 "capabilityCode": "EAMC27215"
+              },
+              {
+                "methodName": "EAMC27300",
+                "requestStream": false,
+                "requestType": "EAMV27396",
+                "responseStream": false,
+                "responseType": "EAMV27397",
+                "capabilityCode": "EAMC27300"
+              },
+              {
+                "methodName": "EAMC27301",
+                "requestStream": false,
+                "requestType": "EAMV27396",
+                "responseStream": false,
+                "responseType": "EAMV27397",
+                "capabilityCode": "EAMC27301"
               },
               {
                 "methodName": "EAMC27216",
