@@ -2693,9 +2693,15 @@ message EAMV27396 {
   string eamvt28607 = 8;
   string eamvt28608 = 9;
   string eamvt28609 = 10;
-  string eamvt28610 = 11;
-  string eamvt28611 = 12;
-  string eamvt28612 = 13;
+  string eamvt28747 = 11;
+  string eamvt28748 = 12;
+  string eamvt28750 = 13;
+  string eamvt28751 = 14;
+  string eamvt28752 = 15;
+  string eamvt28753 = 16;
+  string eamvt28610 = 17;
+  string eamvt28611 = 18;
+  string eamvt28612 = 19;
 }
 
 message EAMV27397 {
