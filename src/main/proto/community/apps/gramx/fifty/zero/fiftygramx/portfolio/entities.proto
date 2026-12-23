@@ -2985,6 +2985,36 @@ message EAMV31038 {
   string eamvt31137 = 13;
 }
 
+message EAMV27408 {
+  string eamvt28755 = 1;
+  string eamvt28756 = 2;
+  string eamvt28757 = 3;
+}
+
+message EAMV27410 {
+  google.protobuf.Struct eamvt28758 = 1;
+  string eamvt28759 = 2;
+  string eamvt28760 = 3;
+  string eamvt28761 = 4;
+  string eamvt28762 = 5;
+}
+
+message EAMV27411 {
+  string eamvt28763 = 1;
+  string eamvt28764 = 2;
+  string eamvt28765 = 3;
+  string eamvt28766 = 4;
+  string eamvt28767 = 5;
+  string eamvt28768 = 6;
+}
+
+message EAMV27412 {
+  google.protobuf.Struct eamvt28769 = 1;
+  string eamvt28770 = 2;
+  string eamvt28771 = 3;
+  string eamvt28772 = 4;
+}
+
 message EAMV27435 {
   string eamvt72022 = 1;
   string eamvt72023 = 2;
