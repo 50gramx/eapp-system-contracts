@@ -6,7 +6,7 @@ import "community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto";
 
 option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/services;services";
 
-service EAMV27410DiscoverService {
-  rpc EAMC27230 (EAMV27384) returns (EAMV27410);
+service EAMV27439DiscoverService {
+  rpc EAMC27426 (EAMV27444) returns (EAMV27439);
 }
 
