@@ -59,6 +59,7 @@ message EAMV27007 {
 message EAMV27008 {
   bool eamvt27027 = 1;
   string eamvt27028 = 2;
+  string eamvt72050 = 3;
 }
 
 message EAMV27009 {
@@ -2305,6 +2306,8 @@ message EAMV27348 {
   bool eamvt28806 = 19;
   repeated EAMV72044 eamvt72044 = 20;
   repeated EAMV72044 eamvt72045 = 21;
+  string eamvt72048 = 22;
+  string eamvt72049 = 23;
 }
 
 message EAMV72044 {
