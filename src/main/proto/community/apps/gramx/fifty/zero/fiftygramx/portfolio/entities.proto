@@ -3029,6 +3029,7 @@ message EAMV27410 {
   string eamvt28760 = 3;
   string eamvt28761 = 4;
   string eamvt28762 = 5;
+  string eamvt72052 = 6;
 }
 
 message EAMV27411 {
