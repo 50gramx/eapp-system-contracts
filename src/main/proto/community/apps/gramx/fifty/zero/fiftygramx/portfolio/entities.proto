@@ -94,6 +94,7 @@ message EAMV27012 {
 
 message EAMV27020 {
   string eamvt27043 = 1;
+  string eamvt72051 = 2;
 }
 
 message EAMV27021 {
