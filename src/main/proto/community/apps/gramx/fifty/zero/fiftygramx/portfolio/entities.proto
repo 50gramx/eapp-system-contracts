@@ -2144,6 +2144,16 @@ message EAMV27327 {
   string eamvt28250 = 14;
   string eamvt28251 = 15;
   repeated EAMV27329 eamvt28252 = 16;
+  repeated EAMV28003 eamvt72054 = 17;
+  repeated EAMV28003 eamvt72055 = 18;
+  repeated EAMV28003 eamvt72056 = 19;
+  repeated EAMV28003 eamvt72057 = 20;
+  repeated EAMV28003 eamvt72058 = 21;
+  repeated EAMV28003 eamvt72059 = 22;
+  repeated EAMV28003 eamvt72060 = 23;
+  repeated EAMV28003 eamvt72061 = 24;
+  repeated EAMV28003 eamvt72062 = 25;
+  string eamvt72063 = 26;
 }
 
 message EAMV27328 {
@@ -2158,6 +2168,12 @@ message EAMV27329 {
   string eamvt28254 = 2;
   bool eamvt28255 = 3;
   string eamvt28256 = 4;
+}
+
+message EAMV28003 {
+  string eamvt28716 = 1;
+  string eamvt28717 = 2;
+  string eamvt28718 = 3;
 }
 
 message EAMV27333 {
@@ -2918,12 +2934,6 @@ message EAMV28001 {
 message EAMV28002 {
   repeated EAMV28003 eamvt28714 = 1;
   string eamvt28715 = 2;
-}
-
-message EAMV28003 {
-  string eamvt28716 = 1;
-  string eamvt28717 = 2;
-  string eamvt28718 = 3;
 }
 
 message EAMV28004 {
