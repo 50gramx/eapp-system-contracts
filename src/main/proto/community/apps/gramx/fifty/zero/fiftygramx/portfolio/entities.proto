@@ -977,6 +977,7 @@ message EAMV27143 {
   string eamvt27580 = 4;
   repeated EAMV27141 eamvt27581 = 5;
   EAMV27142 eamvt27582 = 6;
+  google.protobuf.ListValue eamvt72086 = 7;
 }
 
 message EAMV27141 {
@@ -1027,6 +1028,7 @@ message EAMV27150 {
 message EAMV27148 {
   string eamvt27601 = 1;
   string eamvt27602 = 2;
+  string eamvt72087 = 3;
 }
 
 message EAMV27151 {
