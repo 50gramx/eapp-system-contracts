@@ -3110,3 +3110,39 @@ message EAMV27443 {
   bool eamvt72041 = 2;
 }
 
+message EAMV27445 {
+  string eamvt72064 = 1;
+  string eamvt72065 = 2;
+}
+
+message EAMV27447 {
+  repeated EAMV27446 eamvt72071 = 1;
+  string eamvt72072 = 2;
+}
+
+message EAMV27446 {
+  string eamvt72066 = 1;
+  string eamvt72067 = 2;
+  string eamvt72068 = 3;
+  string eamvt72069 = 4;
+  string eamvt72070 = 5;
+}
+
+message EAMV27448 {
+  string eamvt72073 = 1;
+  string eamvt72074 = 2;
+}
+
+message EAMV27449 {
+  string eamvt72075 = 1;
+  string eamvt72076 = 2;
+  string eamvt72077 = 3;
+}
+
+message EAMV27450 {
+  string eamvt72078 = 1;
+  string eamvt72079 = 2;
+  string eamvt72080 = 3;
+  string eamvt72081 = 4;
+}
+
