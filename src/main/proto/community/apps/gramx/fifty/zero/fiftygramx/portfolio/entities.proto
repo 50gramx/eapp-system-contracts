@@ -2486,6 +2486,7 @@ message EAMV27364 {
   repeated EAMV27330 eamvt28415 = 2;
   string eamvt28416 = 3;
   string eamvt28417 = 4;
+  string eamvt72096 = 5;
 }
 
 message EAMV27366 {
@@ -3158,5 +3159,17 @@ message EAMV27450 {
   string eamvt72079 = 2;
   string eamvt72080 = 3;
   string eamvt72081 = 4;
+}
+
+message EAMV27451 {
+  string eamvt72097 = 1;
+  string eamvt72098 = 2;
+  string eamvt72099 = 3;
+}
+
+message EAMV27452 {
+  string eamvt72100 = 1;
+  string eamvt72101 = 2;
+  string eamvt72102 = 3;
 }
 
