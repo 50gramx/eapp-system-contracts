@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:09:32.673Z",
+  "generatedAt": "2026-12-26T04:21:15.979Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -2034,6 +2034,7 @@
         "fiftygramx/portfolio/EAMV27443_service.proto",
         "fiftygramx/portfolio/EAMV27447_service.proto",
         "fiftygramx/portfolio/EAMV27449_service.proto",
+        "fiftygramx/portfolio/EAMV27452_service.proto",
         "fiftygramx/portfolio/EAMV28002_service.proto",
         "fiftygramx/portfolio/EAMV28005_service.proto",
         "fiftygramx/portfolio/EAMV28007_service.proto",
@@ -4733,6 +4734,21 @@
                 "responseStream": false,
                 "responseType": "EAMV27449",
                 "capabilityCode": "EAMC27430"
+              }
+            ]
+          }
+        },
+        "EAMV27452": {
+          "protoFile": "fiftygramx/portfolio/EAMV27452_service.proto",
+          "services": {
+            "EAMV27452DiscoverService": [
+              {
+                "methodName": "EAMC27431",
+                "requestStream": false,
+                "requestType": "EAMV27451",
+                "responseStream": false,
+                "responseType": "EAMV27452",
+                "capabilityCode": "EAMC27431"
               }
             ]
           }
