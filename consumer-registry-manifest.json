@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:55:25.160Z",
+  "generatedAt": "2026-12-28T07:30:43.666Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -1222,6 +1222,8 @@
         "fiftygramx/identity/EAMV31030_service.proto",
         "fiftygramx/identity/EAMV31032_service.proto",
         "fiftygramx/identity/EAMV31034_service.proto",
+        "fiftygramx/identity/EAMV31041_service.proto",
+        "fiftygramx/identity/EAMV31043_service.proto",
         "fiftygramx/identity/entities.proto"
       ],
       "entities": {
@@ -1461,6 +1463,36 @@
                 "responseStream": false,
                 "responseType": "EAMV31034",
                 "capabilityCode": "EAMC31015"
+              }
+            ]
+          }
+        },
+        "EAMV31041": {
+          "protoFile": "fiftygramx/identity/EAMV31041_service.proto",
+          "services": {
+            "EAMV31041DiscoverService": [
+              {
+                "methodName": "EAMC31020",
+                "requestStream": false,
+                "requestType": "EAMV31040",
+                "responseStream": false,
+                "responseType": "EAMV31041",
+                "capabilityCode": "EAMC31020"
+              }
+            ]
+          }
+        },
+        "EAMV31043": {
+          "protoFile": "fiftygramx/identity/EAMV31043_service.proto",
+          "services": {
+            "EAMV31043DiscoverService": [
+              {
+                "methodName": "EAMC31021",
+                "requestStream": false,
+                "requestType": "EAMV31042",
+                "responseStream": false,
+                "responseType": "EAMV31043",
+                "capabilityCode": "EAMC31021"
               }
             ]
           }
