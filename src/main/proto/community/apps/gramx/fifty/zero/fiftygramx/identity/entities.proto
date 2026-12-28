@@ -219,3 +219,22 @@ message EAMV31032 {
   string eamvt31164 = 7;
 }
 
+message EAMV31040 {
+  string value = 1;
+}
+
+message EAMV31041 {
+  google.protobuf.ListValue eamvt31170 = 1;
+  string eamvt31171 = 2;
+  string eamvt31172 = 3;
+}
+
+message EAMV31042 {
+  string eamvt31173 = 1;
+}
+
+message EAMV31043 {
+  string eamvt31174 = 1;
+  string eamvt31175 = 2;
+}
+
