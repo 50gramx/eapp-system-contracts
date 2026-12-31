@@ -14,6 +14,10 @@ message EAMV62001 {
   string eamvt62005 = 5;
   string eamvt62006 = 6;
   string eamvt62007 = 7;
+  string eamvt62075 = 8;
+  string eamvt62076 = 9;
+  string eamvt62077 = 10;
+  string eamvt62078 = 11;
 }
 
 message EAMV62002 {
@@ -22,6 +26,22 @@ message EAMV62002 {
   string eamvt62010 = 3;
   string eamvt62011 = 4;
   string eamvt62012 = 5;
+  string eamvt62079 = 6;
+  string eamvt62080 = 7;
+  google.protobuf.ListValue eamvt62081 = 8;
+  google.protobuf.ListValue eamvt62082 = 9;
+  string eamvt62083 = 10;
+  string eamvt62084 = 11;
+  string eamvt62085 = 12;
+  string eamvt62086 = 13;
+  string eamvt62087 = 14;
+  string eamvt62088 = 15;
+  string eamvt62089 = 16;
+  string eamvt62090 = 17;
+  string eamvt62091 = 18;
+  google.protobuf.ListValue eamvt62092 = 19;
+  string eamvt62093 = 20;
+  string eamvt62094 = 21;
 }
 
 message EAMV62003 {
@@ -47,6 +67,8 @@ message EAMV62004 {
   google.protobuf.Struct eamvt62029 = 1;
   string eamvt62030 = 2;
   string eamvt62031 = 3;
+  string eamvt62095 = 4;
+  string eamvt62096 = 5;
 }
 
 message EAMV62005 {
@@ -58,16 +80,20 @@ message EAMV62006 {
   google.protobuf.Struct eamvt62034 = 1;
   string eamvt62035 = 2;
   string eamvt62036 = 3;
+  string eamvt62097 = 4;
 }
 
 message EAMV62007 {
   string eamvt62037 = 1;
   string eamvt62038 = 2;
+  string eamvt62098 = 3;
+  string eamvt62099 = 4;
 }
 
 message EAMV62008 {
   google.protobuf.Struct eamvt62039 = 1;
   string eamvt62040 = 2;
+  string eamvt62100 = 3;
 }
 
 message EAMV62009 {
@@ -81,6 +107,7 @@ message EAMV62010 {
   google.protobuf.Struct eamvt62045 = 1;
   string eamvt62046 = 2;
   string eamvt62047 = 3;
+  string eamvt62101 = 4;
 }
 
 message EAMV62011 {
@@ -88,6 +115,7 @@ message EAMV62011 {
   string eamvt62049 = 2;
   string eamvt62050 = 3;
   string eamvt62051 = 4;
+  string eamvt62102 = 5;
 }
 
 message EAMV62012 {
@@ -96,6 +124,9 @@ message EAMV62012 {
   string eamvt62054 = 3;
   google.protobuf.ListValue eamvt62055 = 4;
   string eamvt62056 = 5;
+  string eamvt62103 = 6;
+  google.protobuf.ListValue eamvt62104 = 7;
+  string eamvt62105 = 8;
 }
 
 message EAMV62013 {
@@ -112,6 +143,7 @@ message EAMV62015 {
   string eamvt62061 = 1;
   string eamvt62062 = 2;
   string eamvt62063 = 3;
+  string eamvt62106 = 4;
 }
 
 message EAMV62016 {
@@ -126,11 +158,76 @@ message EAMV62017 {
   string eamvt62069 = 1;
   string eamvt62070 = 2;
   string eamvt62071 = 3;
+  string eamvt62107 = 4;
 }
 
 message EAMV62018 {
   string eamvt62072 = 1;
   string eamvt62073 = 2;
   string eamvt62074 = 3;
+}
+
+message EAMV62019 {
+  string eamvt62108 = 1;
+}
+
+message EAMV62020 {
+  string eamvt62109 = 1;
+  string eamvt62110 = 2;
+  string eamvt62111 = 3;
+  string eamvt62112 = 4;
+  string eamvt62113 = 5;
+  string eamvt62114 = 6;
+  string eamvt62115 = 7;
+  string eamvt62116 = 8;
+  string eamvt62117 = 9;
+}
+
+message EAMV62021 {
+  string eamvt62118 = 1;
+  string eamvt62119 = 2;
+  string eamvt62120 = 3;
+  string eamvt62121 = 4;
+  string eamvt62122 = 5;
+  string eamvt62123 = 6;
+}
+
+message EAMV62022 {
+  string eamvt62124 = 1;
+  string eamvt62125 = 2;
+  string eamvt62126 = 3;
+  string eamvt62127 = 4;
+  string eamvt62128 = 5;
+  string eamvt62129 = 6;
+  string eamvt62130 = 7;
+  string eamvt62131 = 8;
+  string eamvt62132 = 9;
+  string eamvt62133 = 10;
+}
+
+message EAMV62023 {
+  string eamvt62134 = 1;
+  string eamvt62135 = 2;
+  string eamvt62136 = 3;
+  string eamvt62137 = 4;
+}
+
+message EAMV62024 {
+  string eamvt62138 = 1;
+  string eamvt62139 = 2;
+  string eamvt62140 = 3;
+  string eamvt62141 = 4;
+  string eamvt62142 = 5;
+}
+
+message EAMV62025 {
+  string eamvt62143 = 1;
+}
+
+message EAMV62026 {
+  string eamvt62144 = 1;
+  string eamvt62145 = 2;
+  string eamvt62146 = 3;
+  string eamvt62147 = 4;
 }
 
