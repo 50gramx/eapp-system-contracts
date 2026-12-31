@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:02:26.771Z",
+  "generatedAt": "2026-12-31T03:19:27.125Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -999,6 +999,10 @@
         "fiftygramx/calendar/EAMV62014_service.proto",
         "fiftygramx/calendar/EAMV62016_service.proto",
         "fiftygramx/calendar/EAMV62018_service.proto",
+        "fiftygramx/calendar/EAMV62020_service.proto",
+        "fiftygramx/calendar/EAMV62022_service.proto",
+        "fiftygramx/calendar/EAMV62024_service.proto",
+        "fiftygramx/calendar/EAMV62026_service.proto",
         "fiftygramx/calendar/entities.proto"
       ],
       "entities": {
@@ -1133,6 +1137,66 @@
                 "responseStream": false,
                 "responseType": "EAMV62018",
                 "capabilityCode": "EAMC62009"
+              }
+            ]
+          }
+        },
+        "EAMV62020": {
+          "protoFile": "fiftygramx/calendar/EAMV62020_service.proto",
+          "services": {
+            "EAMV62020DiscoverService": [
+              {
+                "methodName": "EAMC62010",
+                "requestStream": false,
+                "requestType": "EAMV62019",
+                "responseStream": false,
+                "responseType": "EAMV62020",
+                "capabilityCode": "EAMC62010"
+              }
+            ]
+          }
+        },
+        "EAMV62022": {
+          "protoFile": "fiftygramx/calendar/EAMV62022_service.proto",
+          "services": {
+            "EAMV62022DiscoverService": [
+              {
+                "methodName": "EAMC62011",
+                "requestStream": false,
+                "requestType": "EAMV62021",
+                "responseStream": false,
+                "responseType": "EAMV62022",
+                "capabilityCode": "EAMC62011"
+              }
+            ]
+          }
+        },
+        "EAMV62024": {
+          "protoFile": "fiftygramx/calendar/EAMV62024_service.proto",
+          "services": {
+            "EAMV62024DiscoverService": [
+              {
+                "methodName": "EAMC62012",
+                "requestStream": false,
+                "requestType": "EAMV62023",
+                "responseStream": false,
+                "responseType": "EAMV62024",
+                "capabilityCode": "EAMC62012"
+              }
+            ]
+          }
+        },
+        "EAMV62026": {
+          "protoFile": "fiftygramx/calendar/EAMV62026_service.proto",
+          "services": {
+            "EAMV62026DiscoverService": [
+              {
+                "methodName": "EAMC62013",
+                "requestStream": false,
+                "requestType": "EAMV62025",
+                "responseStream": false,
+                "responseType": "EAMV62026",
+                "capabilityCode": "EAMC62013"
               }
             ]
           }
