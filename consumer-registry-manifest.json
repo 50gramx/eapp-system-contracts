@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:50:25.031Z",
+  "generatedAt": "2027-01-02T19:05:04.853Z",
   "contractsSource": "proto-files",
   "protoRoot": "src/main/proto/community/apps/gramx/fifty/zero",
   "packages": {
@@ -5299,6 +5299,98 @@
         },
         "entities": {
           "protoFile": "fiftygramx/sites/entities.proto",
+          "services": {}
+        }
+      }
+    },
+    "community.apps.gramx.fifty.zero.fiftygramx.vault": {
+      "goPackage": "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/vault/services;services",
+      "files": [
+        "fiftygramx/vault/EAMV77002_service.proto",
+        "fiftygramx/vault/EAMV77004_service.proto",
+        "fiftygramx/vault/EAMV77006_service.proto",
+        "fiftygramx/vault/entities.proto"
+      ],
+      "entities": {
+        "EAMV77002": {
+          "protoFile": "fiftygramx/vault/EAMV77002_service.proto",
+          "services": {
+            "EAMV77002DiscoverService": [
+              {
+                "methodName": "EAMC77001",
+                "requestStream": false,
+                "requestType": "EAMV77001",
+                "responseStream": false,
+                "responseType": "EAMV77002",
+                "capabilityCode": "EAMC77001"
+              }
+            ]
+          }
+        },
+        "EAMV77004": {
+          "protoFile": "fiftygramx/vault/EAMV77004_service.proto",
+          "services": {
+            "EAMV77004DiscoverService": [
+              {
+                "methodName": "EAMC77003",
+                "requestStream": false,
+                "requestType": "EAMV77005",
+                "responseStream": false,
+                "responseType": "EAMV77004",
+                "capabilityCode": "EAMC77003"
+              }
+            ]
+          }
+        },
+        "EAMV77006": {
+          "protoFile": "fiftygramx/vault/EAMV77006_service.proto",
+          "services": {
+            "EAMV77006DiscoverService": [
+              {
+                "methodName": "EAMC77002",
+                "requestStream": false,
+                "requestType": "EAMV77005",
+                "responseStream": false,
+                "responseType": "EAMV77006",
+                "capabilityCode": "EAMC77002"
+              },
+              {
+                "methodName": "EAMC77004",
+                "requestStream": false,
+                "requestType": "EAMV77007",
+                "responseStream": false,
+                "responseType": "EAMV77006",
+                "capabilityCode": "EAMC77004"
+              },
+              {
+                "methodName": "EAMC77005",
+                "requestStream": false,
+                "requestType": "EAMV77008",
+                "responseStream": false,
+                "responseType": "EAMV77006",
+                "capabilityCode": "EAMC77005"
+              },
+              {
+                "methodName": "EAMC77006",
+                "requestStream": false,
+                "requestType": "EAMV77008",
+                "responseStream": false,
+                "responseType": "EAMV77006",
+                "capabilityCode": "EAMC77006"
+              },
+              {
+                "methodName": "EAMC77007",
+                "requestStream": false,
+                "requestType": "EAMV77009",
+                "responseStream": false,
+                "responseType": "EAMV77006",
+                "capabilityCode": "EAMC77007"
+              }
+            ]
+          }
+        },
+        "entities": {
+          "protoFile": "fiftygramx/vault/entities.proto",
           "services": {}
         }
       }
