@@ -1,0 +1,66 @@
+syntax = "proto3";
+
+package community.apps.gramx.fifty.zero.fiftygramx.vault;
+
+import "google/protobuf/struct.proto";
+
+option go_package = "github.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/vault/entities;entities";
+
+message EAMV77001 {
+  string eamvt77001 = 1;
+}
+
+message EAMV77002 {
+  string eamvt77003 = 1;
+  google.protobuf.ListValue eamvt77004 = 2;
+  string eamvt77005 = 3;
+  string eamvt77006 = 4;
+}
+
+message EAMV77005 {
+  string eamvt77011 = 1;
+  string eamvt77012 = 2;
+}
+
+message EAMV77006 {
+  string eamvt77016 = 1;
+  string eamvt77017 = 2;
+  string eamvt77018 = 3;
+  string eamvt77019 = 4;
+  string eamvt77020 = 5;
+  string eamvt77021 = 6;
+  google.protobuf.ListValue eamvt77022 = 7;
+  google.protobuf.ListValue eamvt77023 = 8;
+  google.protobuf.ListValue eamvt77024 = 9;
+  string eamvt77025 = 10;
+  string eamvt77026 = 11;
+  string eamvt77027 = 12;
+}
+
+message EAMV77004 {
+  string eamvt77007 = 1;
+  string eamvt77008 = 2;
+  google.protobuf.Struct eamvt77009 = 3;
+  string eamvt77010 = 4;
+}
+
+message EAMV77007 {
+  string eamvt77028 = 1;
+  string eamvt77029 = 2;
+  string eamvt77030 = 3;
+  string eamvt77031 = 4;
+  string eamvt77032 = 5;
+}
+
+message EAMV77008 {
+  string eamvt77033 = 1;
+  string eamvt77034 = 2;
+  string eamvt77035 = 3;
+}
+
+message EAMV77009 {
+  string eamvt77036 = 1;
+  string eamvt77037 = 2;
+  string eamvt77038 = 3;
+}
+
