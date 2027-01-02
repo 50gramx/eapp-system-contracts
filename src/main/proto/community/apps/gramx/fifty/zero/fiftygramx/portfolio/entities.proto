@@ -118,6 +118,9 @@ message EAMV27022 {
   string eamvt27055 = 5;
   google.protobuf.ListValue eamvt27056 = 6;
   string eamvt72053 = 7;
+  string eamvt73510 = 8;
+  string eamvt73511 = 9;
+  string eamvt73512 = 10;
 }
 
 message EAMV27023 {
