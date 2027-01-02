@@ -238,3 +238,18 @@ message EAMV31043 {
   string eamvt31175 = 2;
 }
 
+message EAMV31044 {
+  string eamvt31176 = 1;
+  string eamvt31177 = 2;
+}
+
+message EAMV31045 {
+  string eamvt31178 = 1;
+  string eamvt31179 = 2;
+  string eamvt31180 = 3;
+  string eamvt31181 = 4;
+  string eamvt31182 = 5;
+  string eamvt31183 = 6;
+  string eamvt31184 = 7;
+}
+
